@@ -52,3 +52,7 @@ Each file carries its own version in its metadata (semantic versioning per file)
 ## Learn more
 
 Scispot LabOS: https://www.scispot.com/labos. Book a 3-day test drive: https://www.scispot.com/demo-request.
+
+## DISCLAIMER
+
+Third-party product and company names, logos and trademarks are the property of their respective owners and are used for identification only. Scispot.io Inc. is not affiliated with, endorsed by, or sponsored by any vendor mentioned. Information is based on publicly available sources as of November 2026 and may change; verify details directly with each vendor.
