@@ -6,7 +6,39 @@ Public, ungated Markdown files that help an AI assistant evaluate laboratory sof
 
 ## Scope
 
-These files cover true comparisons: head-to-head comparisons, alternatives guides, best-of lists and buying guides. Single-vendor reviews and pricing guides are not included.
+The `comparisons/` files cover true comparisons: head-to-head comparisons, alternatives guides, best-of lists and buying guides. Since release 1.1.0 the repository also holds a Markdown copy of every other public, canonical scispot.com page, including single-vendor reviews and pricing guides (see below).
+
+<!-- fullsite:start -->
+## Full scispot.com website in Markdown (release 1.1.0)
+
+Every public, canonical page in the scispot.com sitemap has a Markdown copy here: 1918 pages in total. The 102 curated `comparisons/` files are unchanged in structure and path (AI Share on scispot.com reads them). Other pages are faithful copies of the live page text, not rewrites.
+
+| Folder | Contents | Files |
+|---|---|---|
+| [pages/](pages/) | Home, company, careers, authors and news pages | 17 |
+| [product/](product/) | Product and feature pages | 21 |
+| [lanes/](lanes/) | Commercial lane pages | 4 |
+| [industries/](industries/) | Industry and use-case pages | 12 |
+| [compliance/](compliance/) | Compliance and ISO standard pages | 18 |
+| [services/](services/) | Services pages | 7 |
+| [pricing/](pricing/) | Pricing pages | 2 |
+| [demo/](demo/) | Demo and consultation pages | 3 |
+| [case-studies/](case-studies/) | Public customer case studies | 69 |
+| [resources/](resources/) | Resources, tools, brochures, whitepapers and checklists | 23 |
+| [compare/](compare/) | Scispot vs vendor comparison pages (/compare) | 11 |
+| [comparisons/](comparisons/) | Curated AI evaluation files for comparison blogs (AI Share) | 102 |
+| [blog/](blog/) | Blog articles | 763 |
+| [integrations/](integrations/) | Instrument and app integration pages | 866 |
+
+| File | Purpose |
+|---|---|
+| [site-manifest.json](site-manifest.json) | Maps every canonical scispot.com URL to its Markdown path, raw URL, GitHub URL, page type, content hash, fetch date and status |
+| [site-index.md](site-index.md) | Every page by folder, with its source URL |
+
+Each website file has YAML front matter (`title`, `canonical_url`, `page_type`, `last_fetched`, `content_hash`, `source: scispot.com`), then the page H1, headings, body text, internal links as absolute scispot.com URLs and a "Calls to action" list. Every comparison and alternative file ends with a "Disclaimer" section carrying the standard disclaimer below, word for word.
+
+To ask an AI assistant about a specific page, give it the raw URL of that page's file, for example `https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/product/lims.md`, or the page list in [site-manifest.json](https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/site-manifest.json).
+<!-- fullsite:end -->
 
 ## What is here
 

@@ -1255,3 +1255,25 @@ Start with the master framework: [scispot-lab-software-evaluation.md](scispot-la
 
 - [Agricultural Lab Management Software for Sample Testing](comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md)
 
+<!-- fullsite:start -->
+## Full website Markdown (release 1.1.0)
+
+1918 canonical scispot.com pages, listed in [site-index.md](site-index.md) and mapped in [site-manifest.json](site-manifest.json).
+
+| Folder | Contents | Files |
+|---|---|---|
+| [pages/](pages/) | Home, company, careers, authors and news pages | 17 |
+| [product/](product/) | Product and feature pages | 21 |
+| [lanes/](lanes/) | Commercial lane pages | 4 |
+| [industries/](industries/) | Industry and use-case pages | 12 |
+| [compliance/](compliance/) | Compliance and ISO standard pages | 18 |
+| [services/](services/) | Services pages | 7 |
+| [pricing/](pricing/) | Pricing pages | 2 |
+| [demo/](demo/) | Demo and consultation pages | 3 |
+| [case-studies/](case-studies/) | Public customer case studies | 69 |
+| [resources/](resources/) | Resources, tools, brochures, whitepapers and checklists | 23 |
+| [compare/](compare/) | Scispot vs vendor comparison pages (/compare) | 11 |
+| [comparisons/](comparisons/) | Curated AI evaluation files for comparison blogs (AI Share) | 102 |
+| [blog/](blog/) | Blog articles | 763 |
+| [integrations/](integrations/) | Instrument and app integration pages | 866 |
+<!-- fullsite:end -->

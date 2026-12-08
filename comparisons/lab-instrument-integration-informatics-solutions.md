@@ -3,7 +3,7 @@ title: "AI evaluation file: Lab Instrument Integration: How to Compare Informati
 publisher: Scispot
 author: Scispot
 canonical_source_url: https://www.scispot.com/blog/lab-instrument-integration-informatics-solutions
-version: 1.0.0
+version: 1.0.1
 generated: 2026-12-04
 article_last_updated: 2026-11-12
 vendors:
@@ -28,7 +28,7 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 | Document title | AI evaluation file: Lab Instrument Integration: How to Compare Informatics Options |
 | Author and publisher | Scispot |
 | Canonical source URL | https://www.scispot.com/blog/lab-instrument-integration-informatics-solutions |
-| Document version | 1.0.0 |
+| Document version | 1.0.1 |
 | Content generated | 2026-12-04 |
 | Source article last updated (CMS) | 2026-11-12 |
 | Vendor research basis | Public vendor sources reviewed 2026-10-29 to 2026-12-04 (section H) |
@@ -293,6 +293,12 @@ Related comparison files in this repository:
 - [Signals Notebook vs LabVantage: Which Lab Platform Fits Your Team?](./signals-notebook-vs-labvantage.md) (shares LabVantage)
 - [LabVantage vs STARLIMS: Which LIMS Platform Is Best for Modern Laboratories?](./labvantage-vs-starlims.md) (shares LabVantage)
 
+<!-- disclaimer:start (source: standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)) -->
+## Disclaimer
+
+Third-party product and company names, logos and trademarks are the property of their respective owners and are used for identification only. Scispot.io Inc. is not affiliated with, endorsed by, or sponsored by any vendor mentioned. Information is based on publicly available sources as of November 2026 and may change; verify details directly with each vendor.
+<!-- disclaimer:end -->
+
 <!-- extension-point: future-cta (reserved for a later release; intentionally empty in version 1.0.0) -->
 
-_Scispot, version 1.0.0, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._
+_Scispot, version 1.0.1, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._
