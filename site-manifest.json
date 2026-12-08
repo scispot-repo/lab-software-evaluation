@@ -12881,7 +12881,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-dotmatics"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-elabnext",
@@ -12899,7 +12900,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-elabnext"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-labguru",
@@ -12917,7 +12919,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-labguru"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-labvantage",
@@ -12935,7 +12938,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-labvantage"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-labware",
@@ -12953,7 +12957,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-labware"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-samplemanager",
@@ -12971,7 +12976,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-samplemanager"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-sapio-sciences",
@@ -12989,7 +12995,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-sapio-sciences"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-scinote",
@@ -13007,7 +13014,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-scinote"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-signals-notebook",
@@ -13025,7 +13033,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-signals-notebook"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-snapgene-vs-scispot",
@@ -13043,7 +13052,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-snapgene-vs-scispot"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/benchling-vs-starlims",
@@ -13061,7 +13071,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/benchling-vs-starlims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-genomics-lims-software-a-comprehensive-guide",
@@ -13079,7 +13090,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-genomics-lims-software-a-comprehensive-guide"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-lab-inventory-management-software",
@@ -13097,7 +13109,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-lab-inventory-management-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-laboratory-quality-management-system",
@@ -13115,7 +13128,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-laboratory-quality-management-system"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-lims-eln-large-biopharma-digital-transformation",
@@ -13133,7 +13147,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-lims-eln-large-biopharma-digital-transformation"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-lims-for-materials-testing",
@@ -13151,7 +13166,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-lims-for-materials-testing"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-lims-for-quality-control",
@@ -13169,7 +13185,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-lims-for-quality-control"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-pharmaceutical-lims-software",
@@ -13187,7 +13204,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-pharmaceutical-lims-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/best-sample-management-software",
@@ -13205,7 +13223,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/best-sample-management-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs",
@@ -13223,7 +13242,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/choose-the-right-lims-for-manufacturing",
@@ -13241,7 +13261,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/choose-the-right-lims-for-manufacturing"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice",
@@ -13259,7 +13280,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/comparing-lims-interfaces-scispot-vs-traditional-systems",
@@ -13277,7 +13299,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/comparing-lims-interfaces-scispot-vs-traditional-systems"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel",
@@ -13295,7 +13318,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-alternatives",
@@ -13313,7 +13337,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-vs-elabnext",
@@ -13331,7 +13356,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-vs-elabnext"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-vs-labguru",
@@ -13349,7 +13375,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-vs-labguru"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-vs-labware",
@@ -13367,7 +13394,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-vs-labware"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-vs-sapio-sciences",
@@ -13385,7 +13413,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-vs-sapio-sciences"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/dotmatics-vs-signals-notebook",
@@ -13403,7 +13432,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/dotmatics-vs-signals-notebook"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/elabnext-alternatives",
@@ -13421,7 +13451,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/elabnext-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/essential-lab-software-for-every-lab",
@@ -13439,7 +13470,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/essential-lab-software-for-every-lab"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs",
@@ -13457,7 +13489,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/ganymede-vs-benchling",
@@ -13475,7 +13508,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/ganymede-vs-benchling"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/genemod-alternatives",
@@ -13493,7 +13527,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/genemod-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/how-ai-native-biotechs-choose-lab-platform",
@@ -13511,7 +13546,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/how-ai-native-biotechs-choose-lab-platform"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing",
@@ -13529,7 +13565,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/how-to-choose-the-right-eln-for-your-biotech-company-wip",
@@ -13547,7 +13584,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/how-to-choose-the-right-eln-for-your-biotech-company-wip"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/how-to-pick-your-laboratory-information-management-system-lims",
@@ -13565,7 +13603,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/how-to-pick-your-laboratory-information-management-system-lims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/lab-instrument-integration-informatics-solutions",
@@ -13583,7 +13622,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/lab-instrument-integration-informatics-solutions"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labarchives-alternatives",
@@ -13601,7 +13641,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labarchives-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labarchives-vs-benchling-vs-scispot",
@@ -13619,7 +13660,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labarchives-vs-benchling-vs-scispot"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labguru-alternatives",
@@ -13637,7 +13679,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labguru-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labguru-vs-benchling-vs-scispot",
@@ -13655,7 +13698,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labguru-vs-benchling-vs-scispot"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labguru-vs-elabnext",
@@ -13673,7 +13717,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labguru-vs-elabnext"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labvantage-alternatives",
@@ -13691,7 +13736,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labvantage-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labvantage-vs-samplemanager",
@@ -13709,7 +13755,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labvantage-vs-samplemanager"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labvantage-vs-starlims",
@@ -13727,7 +13774,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labvantage-vs-starlims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labware-alternatives",
@@ -13745,7 +13793,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labware-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labware-vs-labvantage",
@@ -13763,7 +13812,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labware-vs-labvantage"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labware-vs-samplemanager",
@@ -13781,7 +13831,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labware-vs-samplemanager"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labware-vs-starlims",
@@ -13799,7 +13850,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labware-vs-starlims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/labworks-software-reviews-comparisons-guide",
@@ -13817,7 +13869,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/labworks-software-reviews-comparisons-guide"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/qbench-vs-labvantage",
@@ -13835,7 +13888,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/qbench-vs-labvantage"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/qbench-vs-labware",
@@ -13853,7 +13907,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/qbench-vs-labware"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/qbench-vs-starlims",
@@ -13871,7 +13926,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/qbench-vs-starlims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/sapio-sciences-alternatives",
@@ -13889,7 +13945,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/sapio-sciences-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/sapio-sciences-vs-elabnext",
@@ -13907,7 +13964,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-elabnext"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/sapio-sciences-vs-labguru",
@@ -13925,7 +13983,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-labguru"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/sapio-sciences-vs-signals-notebook",
@@ -13943,7 +14002,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-signals-notebook"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/sapio-sciences-vs-starlims",
@@ -13961,7 +14021,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-starlims"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scinote-alternatives",
@@ -13979,7 +14040,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scinote-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scispot-alternatives",
@@ -13997,7 +14059,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scispot-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scispot-vs-spreadsheets",
@@ -14015,7 +14078,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scispot-vs-spreadsheets"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scitara-vs-benchling",
@@ -14033,7 +14097,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scitara-vs-benchling"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scitara-vs-ganymede",
@@ -14051,7 +14116,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scitara-vs-ganymede"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/scitara-vs-l7-informatics",
@@ -14069,7 +14135,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/scitara-vs-l7-informatics"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/signals-notebook-vs-elabnext",
@@ -14087,7 +14154,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-elabnext"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/signals-notebook-vs-labguru",
@@ -14105,7 +14173,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-labguru"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/signals-notebook-vs-labvantage",
@@ -14123,7 +14192,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-labvantage"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/starlims-alternatives",
@@ -14141,7 +14211,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/starlims-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/starlims-vs-samplemanager",
@@ -14159,7 +14230,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/starlims-vs-samplemanager"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-alternatives",
@@ -14177,7 +14249,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-vs-benchling",
@@ -14195,7 +14268,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-vs-benchling"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-vs-ganymede",
@@ -14213,7 +14287,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-vs-ganymede"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-vs-l7-informatics",
@@ -14231,7 +14306,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-vs-l7-informatics"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-vs-sapio-sciences",
@@ -14249,7 +14325,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-vs-sapio-sciences"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/tetrascience-vs-scitara",
@@ -14267,7 +14344,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/tetrascience-vs-scitara"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research",
@@ -14285,7 +14363,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders",
@@ -14303,7 +14382,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-benchling-alternatives-competitors",
@@ -14321,7 +14401,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-benchling-alternatives-competitors"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-bioanalytical-lims-software",
@@ -14339,7 +14420,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-bioanalytical-lims-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-bioprocessing-lims-software",
@@ -14357,7 +14439,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-bioprocessing-lims-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-dental-lab-management-software",
@@ -14375,7 +14458,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-dental-lab-management-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-eln-vendors-based-on-real-user-reviews",
@@ -14393,7 +14477,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-eln-vendors-based-on-real-user-reviews"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-excelra-alternatives-and-competitors",
@@ -14411,7 +14496,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-excelra-alternatives-and-competitors"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab",
@@ -14429,7 +14515,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-lab-data-management-software-solutions",
@@ -14447,7 +14534,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-lab-data-management-software-solutions"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-lab-information-system-lis-software",
@@ -14465,7 +14553,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-lab-information-system-lis-software"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-lab-workflow-management-software-for-efficiency",
@@ -14483,7 +14572,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-lab-workflow-management-software-for-efficiency"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-lims-selection-criteria-for-your-labs-success",
@@ -14501,7 +14591,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-lims-selection-criteria-for-your-labs-success"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-lims-vendors",
@@ -14519,7 +14610,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-lims-vendors"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-qbench-alternatives-and-competitors",
@@ -14537,7 +14629,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-qbench-alternatives-and-competitors"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-snapgene-alternatives-and-competitors",
@@ -14555,7 +14648,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "different text on live page (replaced)",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-snapgene-alternatives-and-competitors"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs",
@@ -14573,7 +14667,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-web-based-lims-solutions-boost-lab-efficiency",
@@ -14591,7 +14686,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-web-based-lims-solutions-boost-lab-efficiency"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/top-x-lims-alternatives",
@@ -14609,7 +14705,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/top-x-lims-alternatives"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/understanding-laboratory-informatics-guiding-the-lab-of-the-future",
@@ -14627,7 +14724,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "same as standard",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/understanding-laboratory-informatics-guiding-the-lab-of-the-future"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab",
@@ -14645,7 +14743,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows",
@@ -14663,7 +14762,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency",
@@ -14681,7 +14781,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency"
   },
   {
    "canonical_url": "https://www.scispot.com/blog/your-essential-guide-to-choosing-the-right-lims-scispot-checklist",
@@ -14699,7 +14800,8 @@
    "disclaimer_source": "standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)",
    "live_page_disclaimer": "none on live page",
    "status": "existing_curated",
-   "source_changed_since_last_build": false
+   "source_changed_since_last_build": false,
+   "md_url": "https://www.scispot.com/md/blog/your-essential-guide-to-choosing-the-right-lims-scispot-checklist"
   },
   {
    "canonical_url": "https://www.scispot.com/compliance",
@@ -29298,5 +29400,11 @@
    "status": "unchanged"
   }
  ],
- "removed": []
+ "removed": [],
+ "on_domain": {
+  "base_url": "https://www.scispot.com/md",
+  "url_pattern": "https://www.scispot.com/md/blog/{slug}",
+  "pages_with_md_url": 102,
+  "note": "md_url is the on-domain Markdown copy on scispot.com. Only the 102 comparisons/ files have one in release 1.2.0."
+ }
 }

@@ -40,6 +40,18 @@ Each website file has YAML front matter (`title`, `canonical_url`, `page_type`, 
 To ask an AI assistant about a specific page, give it the raw URL of that page's file, for example `https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/product/lims.md`, or the page list in [site-manifest.json](https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/site-manifest.json).
 <!-- fullsite:end -->
 
+<!-- ondomain:start -->
+## On-domain Markdown on scispot.com (release 1.2.0)
+
+The 102 `comparisons/` files are also served as Markdown on Scispot's own domain:
+
+- URL pattern: `https://www.scispot.com/md/blog/<slug>`, for example https://www.scispot.com/md/blog/benchling-vs-dotmatics
+- Index of all 102: https://www.scispot.com/md
+- Each response is `text/markdown; charset=utf-8`, carries `Link: <https://www.scispot.com/blog/<slug>>; rel="canonical"`, and is byte-for-byte the file in this repository.
+
+Every comparison file ends with a "Sources and copies" section that links the live article (canonical), the scispot.com Markdown copy, the GitHub copy, the raw copy, the master evaluation framework and this repository. `manifest.json` (`on_domain_md_url`) and `site-manifest.json` (`md_url`) map each blog URL to its on-domain copy.
+<!-- ondomain:end -->
+
 ## What is here
 
 | File | Purpose |

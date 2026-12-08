@@ -21,7 +21,7 @@
    "path": "comparisons/benchling-vs-dotmatics.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-dotmatics.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-dotmatics.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6aac300af78c7f6cb5c04a48",
@@ -38,7 +38,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-dotmatics"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-elabnext",
@@ -47,7 +48,7 @@
    "path": "comparisons/benchling-vs-elabnext.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-elabnext.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-elabnext.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6aac303ac724c3164646a2f9",
@@ -64,7 +65,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-elabnext"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-labguru",
@@ -73,7 +75,7 @@
    "path": "comparisons/benchling-vs-labguru.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-labguru.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-labguru.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6aac303f6f04699b640325ac",
@@ -91,7 +93,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-labguru"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-labvantage",
@@ -100,7 +103,7 @@
    "path": "comparisons/benchling-vs-labvantage.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-labvantage.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-labvantage.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6aac30436c6552e2f49ea129",
@@ -117,7 +120,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-labvantage"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-labware",
@@ -126,7 +130,7 @@
    "path": "comparisons/benchling-vs-labware.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-labware.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-labware.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6aac304872f5d066198f9091",
@@ -144,7 +148,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-labware"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-samplemanager",
@@ -153,7 +158,7 @@
    "path": "comparisons/benchling-vs-samplemanager.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-samplemanager.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-samplemanager.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6aac304d4b4b1591e51d1082",
@@ -171,7 +176,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-samplemanager"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-sapio-sciences",
@@ -180,7 +186,7 @@
    "path": "comparisons/benchling-vs-sapio-sciences.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-sapio-sciences.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-sapio-sciences.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-30",
    "cms_item_id": "6aac305229e8c6d00d66d812",
@@ -198,7 +204,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-sapio-sciences"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-scinote",
@@ -207,7 +214,7 @@
    "path": "comparisons/benchling-vs-scinote.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-scinote.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-scinote.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6aac30575ddb30e21b09e171",
@@ -225,7 +232,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Computational and data-science-driven teams"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-scinote"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-signals-notebook",
@@ -234,7 +242,7 @@
    "path": "comparisons/benchling-vs-signals-notebook.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-signals-notebook.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-signals-notebook.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6aac305b529f6b807bbfc9e6",
@@ -251,7 +259,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-signals-notebook"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-snapgene-vs-scispot",
@@ -260,7 +269,7 @@
    "path": "comparisons/benchling-vs-snapgene-vs-scispot.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-snapgene-vs-scispot.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-snapgene-vs-scispot.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "67d6e761781da2c371e61db7",
@@ -278,7 +287,8 @@
     "Biobanks and sample repositories",
     "Bioanalytical and regulated CRO labs (LC-MS/MS, study samples)"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-snapgene-vs-scispot"
   },
   {
    "blog_url": "https://www.scispot.com/blog/benchling-vs-starlims",
@@ -287,7 +297,7 @@
    "path": "comparisons/benchling-vs-starlims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/benchling-vs-starlims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-starlims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6aac3060ac376764c847d069",
@@ -305,7 +315,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/benchling-vs-starlims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-genomics-lims-software-a-comprehensive-guide",
@@ -314,7 +325,7 @@
    "path": "comparisons/best-genomics-lims-software-a-comprehensive-guide.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-genomics-lims-software-a-comprehensive-guide.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-genomics-lims-software-a-comprehensive-guide.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67cdc6492a38f2d82d81a7c5",
@@ -334,7 +345,8 @@
     "QC, pharma and manufacturing labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-genomics-lims-software-a-comprehensive-guide"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-lab-inventory-management-software",
@@ -343,7 +355,7 @@
    "path": "comparisons/best-lab-inventory-management-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-lab-inventory-management-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-lab-inventory-management-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6ad65221d1d10766ca4bbadd",
@@ -363,7 +375,8 @@
     "Biobanks and sample repositories",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-lab-inventory-management-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-laboratory-quality-management-system",
@@ -372,7 +385,7 @@
    "path": "comparisons/best-laboratory-quality-management-system.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-laboratory-quality-management-system.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-laboratory-quality-management-system.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "6ad8f7c3b66554fa27634b93",
@@ -386,7 +399,8 @@
     "QC, pharma and manufacturing labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-laboratory-quality-management-system"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-lims-eln-large-biopharma-digital-transformation",
@@ -395,7 +409,7 @@
    "path": "comparisons/best-lims-eln-large-biopharma-digital-transformation.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-lims-eln-large-biopharma-digital-transformation.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-lims-eln-large-biopharma-digital-transformation.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6af30f06c60e3ddb47c84a4d",
@@ -415,7 +429,8 @@
     "Biotech R&D and assay development labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-lims-eln-large-biopharma-digital-transformation"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-lims-for-materials-testing",
@@ -424,7 +439,7 @@
    "path": "comparisons/best-lims-for-materials-testing.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-lims-for-materials-testing.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-lims-for-materials-testing.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-05",
    "cms_item_id": "686f83b15ea97da182752dde",
@@ -444,7 +459,8 @@
     "Biobanks and sample repositories",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-lims-for-materials-testing"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-lims-for-quality-control",
@@ -453,7 +469,7 @@
    "path": "comparisons/best-lims-for-quality-control.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-lims-for-quality-control.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-lims-for-quality-control.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-10-27",
    "cms_item_id": "68cc106d32ea89f3d2edcb3f",
@@ -474,7 +490,8 @@
     "Biotech R&D and assay development labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-lims-for-quality-control"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-pharmaceutical-lims-software",
@@ -483,7 +500,7 @@
    "path": "comparisons/best-pharmaceutical-lims-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-pharmaceutical-lims-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-pharmaceutical-lims-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-20",
    "cms_item_id": "68c426a28e18f48795c7ca54",
@@ -504,7 +521,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-pharmaceutical-lims-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/best-sample-management-software",
@@ -513,7 +531,7 @@
    "path": "comparisons/best-sample-management-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/best-sample-management-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/best-sample-management-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6aad6359699ec4239152ffe5",
@@ -534,7 +552,8 @@
     "QC, pharma and manufacturing labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/best-sample-management-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs",
@@ -543,7 +562,7 @@
    "path": "comparisons/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-13",
    "cms_item_id": "6904b533753ab58de879ec3c",
@@ -558,7 +577,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Computational and data-science-driven teams"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs"
   },
   {
    "blog_url": "https://www.scispot.com/blog/choose-the-right-lims-for-manufacturing",
@@ -567,7 +587,7 @@
    "path": "comparisons/choose-the-right-lims-for-manufacturing.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/choose-the-right-lims-for-manufacturing.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/choose-the-right-lims-for-manufacturing.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "695b954b87fc5a89a95bd60c",
@@ -581,7 +601,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/choose-the-right-lims-for-manufacturing"
   },
   {
    "blog_url": "https://www.scispot.com/blog/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice",
@@ -590,7 +611,7 @@
    "path": "comparisons/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-10-30",
    "cms_item_id": "6712bd8b0edc7b0c89a7b438",
@@ -606,7 +627,8 @@
     "QC, pharma and manufacturing labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice"
   },
   {
    "blog_url": "https://www.scispot.com/blog/comparing-lims-interfaces-scispot-vs-traditional-systems",
@@ -615,7 +637,7 @@
    "path": "comparisons/comparing-lims-interfaces-scispot-vs-traditional-systems.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/comparing-lims-interfaces-scispot-vs-traditional-systems.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/comparing-lims-interfaces-scispot-vs-traditional-systems.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-10-21",
    "cms_item_id": "66abb74698f69c118b15558a",
@@ -627,7 +649,8 @@
    "lab_types": [
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/comparing-lims-interfaces-scispot-vs-traditional-systems"
   },
   {
    "blog_url": "https://www.scispot.com/blog/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel",
@@ -636,7 +659,7 @@
    "path": "comparisons/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-18",
    "cms_item_id": "688d2cdb82f4a5eaf69567b2",
@@ -652,7 +675,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Computational and data-science-driven teams"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-alternatives",
@@ -661,7 +685,7 @@
    "path": "comparisons/dotmatics-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-20",
    "cms_item_id": "6ab6aec2695e098244ed91d8",
@@ -682,7 +706,8 @@
     "QC, pharma and manufacturing labs",
     "Computational and data-science-driven teams"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-vs-elabnext",
@@ -691,7 +716,7 @@
    "path": "comparisons/dotmatics-vs-elabnext.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-vs-elabnext.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-vs-elabnext.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-18",
    "cms_item_id": "6ab3fcdba916b884f133f9d6",
@@ -709,7 +734,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-vs-elabnext"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-vs-labguru",
@@ -718,7 +744,7 @@
    "path": "comparisons/dotmatics-vs-labguru.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-vs-labguru.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-vs-labguru.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-18",
    "cms_item_id": "6ab421d05bcdec22639f45e2",
@@ -735,7 +761,8 @@
     "Academic labs and core facilities",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-vs-labguru"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-vs-labware",
@@ -744,7 +771,7 @@
    "path": "comparisons/dotmatics-vs-labware.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-vs-labware.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-vs-labware.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab421de35a4803941e38dda",
@@ -759,7 +786,8 @@
     "Biotech R&D and assay development labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-vs-labware"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-vs-sapio-sciences",
@@ -768,7 +796,7 @@
    "path": "comparisons/dotmatics-vs-sapio-sciences.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-vs-sapio-sciences.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-vs-sapio-sciences.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6ab421e714b45413aa4f2f61",
@@ -785,7 +813,8 @@
     "QC, pharma and manufacturing labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-vs-sapio-sciences"
   },
   {
    "blog_url": "https://www.scispot.com/blog/dotmatics-vs-signals-notebook",
@@ -794,7 +823,7 @@
    "path": "comparisons/dotmatics-vs-signals-notebook.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/dotmatics-vs-signals-notebook.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/dotmatics-vs-signals-notebook.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab421ee394684a380ad799a",
@@ -811,7 +840,8 @@
     "Academic labs and core facilities",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/dotmatics-vs-signals-notebook"
   },
   {
    "blog_url": "https://www.scispot.com/blog/elabnext-alternatives",
@@ -820,7 +850,7 @@
    "path": "comparisons/elabnext-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/elabnext-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/elabnext-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6ab6aec9e09bdc82fc4d92b7",
@@ -842,7 +872,8 @@
     "QC, pharma and manufacturing labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/elabnext-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/essential-lab-software-for-every-lab",
@@ -851,7 +882,7 @@
    "path": "comparisons/essential-lab-software-for-every-lab.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/essential-lab-software-for-every-lab.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/essential-lab-software-for-every-lab.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6489bd1c063d475d742d5d98",
@@ -881,7 +912,8 @@
     "Environmental, food and materials testing labs",
     "Bioanalytical and regulated CRO labs (LC-MS/MS, study samples)"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/essential-lab-software-for-every-lab"
   },
   {
    "blog_url": "https://www.scispot.com/blog/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs",
@@ -890,7 +922,7 @@
    "path": "comparisons/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67a29c42275013b35493101a",
@@ -906,7 +938,8 @@
     "QC, pharma and manufacturing labs",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs"
   },
   {
    "blog_url": "https://www.scispot.com/blog/ganymede-vs-benchling",
@@ -915,7 +948,7 @@
    "path": "comparisons/ganymede-vs-benchling.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/ganymede-vs-benchling.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/ganymede-vs-benchling.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6ab421f8dc9760c98c45f9e3",
@@ -932,7 +965,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/ganymede-vs-benchling"
   },
   {
    "blog_url": "https://www.scispot.com/blog/genemod-alternatives",
@@ -941,7 +975,7 @@
    "path": "comparisons/genemod-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/genemod-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/genemod-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "6b1199789b17008a0dd2f627",
@@ -966,7 +1000,8 @@
     "Environmental, food and materials testing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/genemod-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/how-ai-native-biotechs-choose-lab-platform",
@@ -975,7 +1010,7 @@
    "path": "comparisons/how-ai-native-biotechs-choose-lab-platform.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/how-ai-native-biotechs-choose-lab-platform.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/how-ai-native-biotechs-choose-lab-platform.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "69b9b5b6ba86c1017cbe2858",
@@ -991,7 +1026,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/how-ai-native-biotechs-choose-lab-platform"
   },
   {
    "blog_url": "https://www.scispot.com/blog/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing",
@@ -1000,7 +1036,7 @@
    "path": "comparisons/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-20",
    "cms_item_id": "66c3b9d16e9b5af81fcbc927",
@@ -1015,7 +1051,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing"
   },
   {
    "blog_url": "https://www.scispot.com/blog/how-to-choose-the-right-eln-for-your-biotech-company-wip",
@@ -1024,7 +1061,7 @@
    "path": "comparisons/how-to-choose-the-right-eln-for-your-biotech-company-wip.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/how-to-choose-the-right-eln-for-your-biotech-company-wip.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/how-to-choose-the-right-eln-for-your-biotech-company-wip.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6489bd1c063d475d742d5f25",
@@ -1037,7 +1074,8 @@
     "Biotech R&D and assay development labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/how-to-choose-the-right-eln-for-your-biotech-company-wip"
   },
   {
    "blog_url": "https://www.scispot.com/blog/how-to-pick-your-laboratory-information-management-system-lims",
@@ -1046,7 +1084,7 @@
    "path": "comparisons/how-to-pick-your-laboratory-information-management-system-lims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/how-to-pick-your-laboratory-information-management-system-lims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/how-to-pick-your-laboratory-information-management-system-lims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-18",
    "cms_item_id": "6489bd1c063d475d742d5efc",
@@ -1060,7 +1098,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/how-to-pick-your-laboratory-information-management-system-lims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/lab-instrument-integration-informatics-solutions",
@@ -1069,7 +1108,7 @@
    "path": "comparisons/lab-instrument-integration-informatics-solutions.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/lab-instrument-integration-informatics-solutions.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/lab-instrument-integration-informatics-solutions.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6af30d17761aa9c0da0f3c86",
@@ -1084,7 +1123,8 @@
     "Biotech R&D and assay development labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/lab-instrument-integration-informatics-solutions"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labarchives-alternatives",
@@ -1093,7 +1133,7 @@
    "path": "comparisons/labarchives-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labarchives-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labarchives-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "6b0d6df6d0956fdbb7543bf5",
@@ -1113,7 +1153,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labarchives-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labarchives-vs-benchling-vs-scispot",
@@ -1122,7 +1163,7 @@
    "path": "comparisons/labarchives-vs-benchling-vs-scispot.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labarchives-vs-benchling-vs-scispot.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labarchives-vs-benchling-vs-scispot.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "67d34bfcb182c921fe30b522",
@@ -1140,7 +1181,8 @@
     "Biobanks and sample repositories",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labarchives-vs-benchling-vs-scispot"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labguru-alternatives",
@@ -1149,7 +1191,7 @@
    "path": "comparisons/labguru-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labguru-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labguru-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-30",
    "cms_item_id": "6ab6aed1215430ac7319a886",
@@ -1170,7 +1212,8 @@
     "QC, pharma and manufacturing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labguru-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labguru-vs-benchling-vs-scispot",
@@ -1179,7 +1222,7 @@
    "path": "comparisons/labguru-vs-benchling-vs-scispot.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labguru-vs-benchling-vs-scispot.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labguru-vs-benchling-vs-scispot.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67d6e186efcf2d238741c9f3",
@@ -1197,7 +1240,8 @@
     "Bioanalytical and regulated CRO labs (LC-MS/MS, study samples)",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labguru-vs-benchling-vs-scispot"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labguru-vs-elabnext",
@@ -1206,7 +1250,7 @@
    "path": "comparisons/labguru-vs-elabnext.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labguru-vs-elabnext.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labguru-vs-elabnext.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6ab42209e78e8b7ba580e8e6",
@@ -1223,7 +1267,8 @@
     "QC, pharma and manufacturing labs",
     "Academic labs and core facilities"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labguru-vs-elabnext"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labvantage-alternatives",
@@ -1232,7 +1277,7 @@
    "path": "comparisons/labvantage-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labvantage-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labvantage-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "6ab6aed97c5809b502e7317a",
@@ -1255,7 +1300,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labvantage-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labvantage-vs-samplemanager",
@@ -1264,7 +1310,7 @@
    "path": "comparisons/labvantage-vs-samplemanager.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labvantage-vs-samplemanager.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labvantage-vs-samplemanager.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-17",
    "cms_item_id": "6ab422134b3ddf73a2b14d4c",
@@ -1282,7 +1328,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labvantage-vs-samplemanager"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labvantage-vs-starlims",
@@ -1291,7 +1338,7 @@
    "path": "comparisons/labvantage-vs-starlims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labvantage-vs-starlims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labvantage-vs-starlims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab4221c49b9f715f2bdac46",
@@ -1310,7 +1357,8 @@
     "Biobanks and sample repositories",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labvantage-vs-starlims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labware-alternatives",
@@ -1319,7 +1367,7 @@
    "path": "comparisons/labware-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labware-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labware-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "6ab6aee1e4e001b3d9f455c3",
@@ -1341,7 +1389,8 @@
     "QC, pharma and manufacturing labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labware-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labware-vs-labvantage",
@@ -1350,7 +1399,7 @@
    "path": "comparisons/labware-vs-labvantage.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labware-vs-labvantage.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labware-vs-labvantage.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "6ab42229cde2025bb06165b5",
@@ -1368,7 +1417,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labware-vs-labvantage"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labware-vs-samplemanager",
@@ -1377,7 +1427,7 @@
    "path": "comparisons/labware-vs-samplemanager.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labware-vs-samplemanager.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labware-vs-samplemanager.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422350c9e4b0bfab226f5",
@@ -1395,7 +1445,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labware-vs-samplemanager"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labware-vs-starlims",
@@ -1404,7 +1455,7 @@
    "path": "comparisons/labware-vs-starlims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labware-vs-starlims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labware-vs-starlims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab4223c06895a36fe8c689b",
@@ -1422,7 +1473,8 @@
     "Environmental, food and materials testing labs",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labware-vs-starlims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/labworks-software-reviews-comparisons-guide",
@@ -1431,7 +1483,7 @@
    "path": "comparisons/labworks-software-reviews-comparisons-guide.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/labworks-software-reviews-comparisons-guide.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/labworks-software-reviews-comparisons-guide.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-13",
    "cms_item_id": "69257df5b1cce34c26d8b173",
@@ -1448,7 +1500,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/labworks-software-reviews-comparisons-guide"
   },
   {
    "blog_url": "https://www.scispot.com/blog/qbench-vs-labvantage",
@@ -1457,7 +1510,7 @@
    "path": "comparisons/qbench-vs-labvantage.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/qbench-vs-labvantage.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/qbench-vs-labvantage.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab42245f2f672948c3435f1",
@@ -1475,7 +1528,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/qbench-vs-labvantage"
   },
   {
    "blog_url": "https://www.scispot.com/blog/qbench-vs-labware",
@@ -1484,7 +1538,7 @@
    "path": "comparisons/qbench-vs-labware.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/qbench-vs-labware.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/qbench-vs-labware.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "6ab4224c8a583a7f339f67fe",
@@ -1501,7 +1555,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/qbench-vs-labware"
   },
   {
    "blog_url": "https://www.scispot.com/blog/qbench-vs-starlims",
@@ -1510,7 +1565,7 @@
    "path": "comparisons/qbench-vs-starlims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/qbench-vs-starlims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/qbench-vs-starlims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab4225449b9f715f2bdc93c",
@@ -1528,7 +1583,8 @@
     "Biotech R&D and assay development labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/qbench-vs-starlims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/sapio-sciences-alternatives",
@@ -1537,7 +1593,7 @@
    "path": "comparisons/sapio-sciences-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/sapio-sciences-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/sapio-sciences-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6ab6aee80dfd462531bddfe9",
@@ -1560,7 +1616,8 @@
     "QC, pharma and manufacturing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/sapio-sciences-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/sapio-sciences-vs-elabnext",
@@ -1569,7 +1626,7 @@
    "path": "comparisons/sapio-sciences-vs-elabnext.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/sapio-sciences-vs-elabnext.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/sapio-sciences-vs-elabnext.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab4225c291cb1ed10b94156",
@@ -1587,7 +1644,8 @@
     "Computational and data-science-driven teams",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-elabnext"
   },
   {
    "blog_url": "https://www.scispot.com/blog/sapio-sciences-vs-labguru",
@@ -1596,7 +1654,7 @@
    "path": "comparisons/sapio-sciences-vs-labguru.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/sapio-sciences-vs-labguru.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/sapio-sciences-vs-labguru.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab42265b261dc20fa803324",
@@ -1613,7 +1671,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-labguru"
   },
   {
    "blog_url": "https://www.scispot.com/blog/sapio-sciences-vs-signals-notebook",
@@ -1622,7 +1681,7 @@
    "path": "comparisons/sapio-sciences-vs-signals-notebook.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/sapio-sciences-vs-signals-notebook.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/sapio-sciences-vs-signals-notebook.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab42270dc9760c98c46296b",
@@ -1639,7 +1698,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-signals-notebook"
   },
   {
    "blog_url": "https://www.scispot.com/blog/sapio-sciences-vs-starlims",
@@ -1648,7 +1708,7 @@
    "path": "comparisons/sapio-sciences-vs-starlims.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/sapio-sciences-vs-starlims.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/sapio-sciences-vs-starlims.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab42279f2f672948c34524a",
@@ -1666,7 +1726,8 @@
     "Biobanks and sample repositories",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/sapio-sciences-vs-starlims"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scinote-alternatives",
@@ -1675,7 +1736,7 @@
    "path": "comparisons/scinote-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scinote-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scinote-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-13",
    "cms_item_id": "6ab6aef0927b8668a558c321",
@@ -1697,7 +1758,8 @@
     "Environmental, food and materials testing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scinote-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scispot-alternatives",
@@ -1706,7 +1768,7 @@
    "path": "comparisons/scispot-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scispot-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scispot-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6af436d67177888f2013966c",
@@ -1728,7 +1790,8 @@
     "QC, pharma and manufacturing labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scispot-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scispot-vs-spreadsheets",
@@ -1737,7 +1800,7 @@
    "path": "comparisons/scispot-vs-spreadsheets.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scispot-vs-spreadsheets.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scispot-vs-spreadsheets.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6489bd1c063d475d742d5e53",
@@ -1751,7 +1814,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scispot-vs-spreadsheets"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scitara-vs-benchling",
@@ -1760,7 +1824,7 @@
    "path": "comparisons/scitara-vs-benchling.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scitara-vs-benchling.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scitara-vs-benchling.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "6ab42289267253bfa1cc798b",
@@ -1774,7 +1838,8 @@
    "lab_types": [
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scitara-vs-benchling"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scitara-vs-ganymede",
@@ -1783,7 +1848,7 @@
    "path": "comparisons/scitara-vs-ganymede.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scitara-vs-ganymede.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scitara-vs-ganymede.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-18",
    "cms_item_id": "6ab422910afb7f909eef9d42",
@@ -1799,7 +1864,8 @@
     "QC, pharma and manufacturing labs",
     "Computational and data-science-driven teams"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scitara-vs-ganymede"
   },
   {
    "blog_url": "https://www.scispot.com/blog/scitara-vs-l7-informatics",
@@ -1808,7 +1874,7 @@
    "path": "comparisons/scitara-vs-l7-informatics.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/scitara-vs-l7-informatics.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/scitara-vs-l7-informatics.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-12",
    "cms_item_id": "6ab4229f12f570fd277c42ea",
@@ -1825,7 +1891,8 @@
     "Biotech R&D and assay development labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/scitara-vs-l7-informatics"
   },
   {
    "blog_url": "https://www.scispot.com/blog/signals-notebook-vs-elabnext",
@@ -1834,7 +1901,7 @@
    "path": "comparisons/signals-notebook-vs-elabnext.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/signals-notebook-vs-elabnext.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/signals-notebook-vs-elabnext.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6ab422aa267253bfa1cc8d57",
@@ -1850,7 +1917,8 @@
     "Environmental, food and materials testing labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-elabnext"
   },
   {
    "blog_url": "https://www.scispot.com/blog/signals-notebook-vs-labguru",
@@ -1859,7 +1927,7 @@
    "path": "comparisons/signals-notebook-vs-labguru.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/signals-notebook-vs-labguru.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/signals-notebook-vs-labguru.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422b8291cb1ed10b97253",
@@ -1877,7 +1945,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-labguru"
   },
   {
    "blog_url": "https://www.scispot.com/blog/signals-notebook-vs-labvantage",
@@ -1886,7 +1955,7 @@
    "path": "comparisons/signals-notebook-vs-labvantage.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/signals-notebook-vs-labvantage.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/signals-notebook-vs-labvantage.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422c03e94cdbb3c60470c",
@@ -1902,7 +1971,8 @@
     "Environmental, food and materials testing labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/signals-notebook-vs-labvantage"
   },
   {
    "blog_url": "https://www.scispot.com/blog/starlims-alternatives",
@@ -1911,7 +1981,7 @@
    "path": "comparisons/starlims-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/starlims-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/starlims-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-20",
    "cms_item_id": "6ab6aef8e4e001b3d9f45b1b",
@@ -1932,7 +2002,8 @@
     "QC, pharma and manufacturing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/starlims-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/starlims-vs-samplemanager",
@@ -1941,7 +2012,7 @@
    "path": "comparisons/starlims-vs-samplemanager.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/starlims-vs-samplemanager.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/starlims-vs-samplemanager.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-13",
    "cms_item_id": "6ab422cfe78e8b7ba581387f",
@@ -1959,7 +2030,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/starlims-vs-samplemanager"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-alternatives",
@@ -1968,7 +2040,7 @@
    "path": "comparisons/tetrascience-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-13",
    "cms_item_id": "6ab6af007ed16e2cda0243bd",
@@ -1988,7 +2060,8 @@
     "Biotech R&D and assay development labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-vs-benchling",
@@ -1997,7 +2070,7 @@
    "path": "comparisons/tetrascience-vs-benchling.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-vs-benchling.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-vs-benchling.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-30",
    "cms_item_id": "6ab422de5bcdec22639fd7bc",
@@ -2013,7 +2086,8 @@
     "Computational and data-science-driven teams",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-vs-benchling"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-vs-ganymede",
@@ -2022,7 +2096,7 @@
    "path": "comparisons/tetrascience-vs-ganymede.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-vs-ganymede.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-vs-ganymede.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422e70afb7f909eefce17",
@@ -2038,7 +2112,8 @@
     "QC, pharma and manufacturing labs",
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-vs-ganymede"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-vs-l7-informatics",
@@ -2047,7 +2122,7 @@
    "path": "comparisons/tetrascience-vs-l7-informatics.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-vs-l7-informatics.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-vs-l7-informatics.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422ee0afb7f909eefd204",
@@ -2064,7 +2139,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-vs-l7-informatics"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-vs-sapio-sciences",
@@ -2073,7 +2149,7 @@
    "path": "comparisons/tetrascience-vs-sapio-sciences.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-vs-sapio-sciences.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-vs-sapio-sciences.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "6ab422f414b45413aa4f8f1d",
@@ -2091,7 +2167,8 @@
     "Computational and data-science-driven teams",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-vs-sapio-sciences"
   },
   {
    "blog_url": "https://www.scispot.com/blog/tetrascience-vs-scitara",
@@ -2100,7 +2177,7 @@
    "path": "comparisons/tetrascience-vs-scitara.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/tetrascience-vs-scitara.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/tetrascience-vs-scitara.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-04",
    "cms_item_id": "6ab422fe35a4803941e41f3f",
@@ -2115,7 +2192,8 @@
     "QC, pharma and manufacturing labs",
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/tetrascience-vs-scitara"
   },
   {
    "blog_url": "https://www.scispot.com/blog/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research",
@@ -2124,7 +2202,7 @@
    "path": "comparisons/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "682f30bdec2194ce2cc3290c",
@@ -2141,7 +2219,8 @@
     "Environmental, food and materials testing labs",
     "Academic labs and core facilities"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research"
   },
   {
    "blog_url": "https://www.scispot.com/blog/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders",
@@ -2150,7 +2229,7 @@
    "path": "comparisons/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "688cbd883e1e36106c52e0d4",
@@ -2163,7 +2242,8 @@
     "QC, pharma and manufacturing labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-benchling-alternatives-competitors",
@@ -2172,7 +2252,7 @@
    "path": "comparisons/top-benchling-alternatives-competitors.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-benchling-alternatives-competitors.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-benchling-alternatives-competitors.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "66e097588efe0efcac538311",
@@ -2197,7 +2277,8 @@
     "Academic labs and core facilities",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-benchling-alternatives-competitors"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-bioanalytical-lims-software",
@@ -2206,7 +2287,7 @@
    "path": "comparisons/top-bioanalytical-lims-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-bioanalytical-lims-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-bioanalytical-lims-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67f7f1df70f4498472d19c3f",
@@ -2229,7 +2310,8 @@
     "QC, pharma and manufacturing labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-bioanalytical-lims-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-bioprocessing-lims-software",
@@ -2238,7 +2320,7 @@
    "path": "comparisons/top-bioprocessing-lims-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-bioprocessing-lims-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-bioprocessing-lims-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "6898ced4265d27ca073bf257",
@@ -2258,7 +2340,8 @@
     "Biotech R&D and assay development labs",
     "Bioanalytical and regulated CRO labs (LC-MS/MS, study samples)"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-bioprocessing-lims-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-dental-lab-management-software",
@@ -2267,7 +2350,7 @@
    "path": "comparisons/top-dental-lab-management-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-dental-lab-management-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-dental-lab-management-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6ad2426d4e585cac49a39486",
@@ -2287,7 +2370,8 @@
     "Environmental, food and materials testing labs",
     "Biotech R&D and assay development labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-dental-lab-management-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-eln-vendors-based-on-real-user-reviews",
@@ -2296,7 +2380,7 @@
    "path": "comparisons/top-eln-vendors-based-on-real-user-reviews.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-eln-vendors-based-on-real-user-reviews.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-eln-vendors-based-on-real-user-reviews.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6712d4a2de1b492116d89ee9",
@@ -2319,7 +2403,8 @@
     "Academic labs and core facilities",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-eln-vendors-based-on-real-user-reviews"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-excelra-alternatives-and-competitors",
@@ -2328,7 +2413,7 @@
    "path": "comparisons/top-excelra-alternatives-and-competitors.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-excelra-alternatives-and-competitors.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-excelra-alternatives-and-competitors.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67f86a61d9e4d3d8e32ec979",
@@ -2351,7 +2436,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-excelra-alternatives-and-competitors"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab",
@@ -2360,7 +2446,7 @@
    "path": "comparisons/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-23",
    "cms_item_id": "6712cd95ad828ce7623b3867",
@@ -2378,7 +2464,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-lab-data-management-software-solutions",
@@ -2387,7 +2474,7 @@
    "path": "comparisons/top-lab-data-management-software-solutions.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-lab-data-management-software-solutions.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-lab-data-management-software-solutions.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "67b8e935ce414899c9ddf027",
@@ -2408,7 +2495,8 @@
     "Environmental, food and materials testing labs",
     "Clinical, molecular diagnostics and NGS or qPCR labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-lab-data-management-software-solutions"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-lab-information-system-lis-software",
@@ -2417,7 +2505,7 @@
    "path": "comparisons/top-lab-information-system-lis-software.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-lab-information-system-lis-software.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-lab-information-system-lis-software.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "67c08c059f6d9bff7d7e7758",
@@ -2439,7 +2527,8 @@
     "QC, pharma and manufacturing labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-lab-information-system-lis-software"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-lab-workflow-management-software-for-efficiency",
@@ -2448,7 +2537,7 @@
    "path": "comparisons/top-lab-workflow-management-software-for-efficiency.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-lab-workflow-management-software-for-efficiency.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-lab-workflow-management-software-for-efficiency.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "69bbf740ee1512ce145a420c",
@@ -2465,7 +2554,8 @@
     "Biotech R&D and assay development labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-lab-workflow-management-software-for-efficiency"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-lims-selection-criteria-for-your-labs-success",
@@ -2474,7 +2564,7 @@
    "path": "comparisons/top-lims-selection-criteria-for-your-labs-success.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-lims-selection-criteria-for-your-labs-success.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-lims-selection-criteria-for-your-labs-success.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "6956651d3b36367c9d4b3d69",
@@ -2488,7 +2578,8 @@
     "Environmental, food and materials testing labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-lims-selection-criteria-for-your-labs-success"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-lims-vendors",
@@ -2497,7 +2588,7 @@
    "path": "comparisons/top-lims-vendors.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-lims-vendors.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-lims-vendors.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "65f498ed9bca9e794474aba6",
@@ -2521,7 +2612,8 @@
     "Biobanks and sample repositories",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-lims-vendors"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-qbench-alternatives-and-competitors",
@@ -2530,7 +2622,7 @@
    "path": "comparisons/top-qbench-alternatives-and-competitors.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-qbench-alternatives-and-competitors.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-qbench-alternatives-and-competitors.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-04",
    "cms_item_id": "67dd744c41a4f09913603c62",
@@ -2554,7 +2646,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Academic labs and core facilities"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-qbench-alternatives-and-competitors"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-snapgene-alternatives-and-competitors",
@@ -2563,7 +2656,7 @@
    "path": "comparisons/top-snapgene-alternatives-and-competitors.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-snapgene-alternatives-and-competitors.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-snapgene-alternatives-and-competitors.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "67e40bc905501a91ad55a14e",
@@ -2581,7 +2674,8 @@
     "QC, pharma and manufacturing labs",
     "Academic labs and core facilities"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-snapgene-alternatives-and-competitors"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs",
@@ -2590,7 +2684,7 @@
    "path": "comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "688cbc95a91c3db150622638",
@@ -2609,7 +2703,8 @@
     "Contract testing, CRO and CDMO service labs",
     "Labs replacing Excel, Google Sheets or paper"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-web-based-lims-solutions-boost-lab-efficiency",
@@ -2618,7 +2713,7 @@
    "path": "comparisons/top-web-based-lims-solutions-boost-lab-efficiency.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-web-based-lims-solutions-boost-lab-efficiency.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-web-based-lims-solutions-boost-lab-efficiency.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-03",
    "cms_item_id": "695379a603917bdd852ace97",
@@ -2641,7 +2736,8 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "Biobanks and sample repositories"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-web-based-lims-solutions-boost-lab-efficiency"
   },
   {
    "blog_url": "https://www.scispot.com/blog/top-x-lims-alternatives",
@@ -2650,7 +2746,7 @@
    "path": "comparisons/top-x-lims-alternatives.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-x-lims-alternatives.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-x-lims-alternatives.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "6af5ec043953cddb25d125e6",
@@ -2673,7 +2769,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/top-x-lims-alternatives"
   },
   {
    "blog_url": "https://www.scispot.com/blog/understanding-laboratory-informatics-guiding-the-lab-of-the-future",
@@ -2682,7 +2779,7 @@
    "path": "comparisons/understanding-laboratory-informatics-guiding-the-lab-of-the-future.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/understanding-laboratory-informatics-guiding-the-lab-of-the-future.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/understanding-laboratory-informatics-guiding-the-lab-of-the-future.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-01",
    "cms_item_id": "6654bb3c7adb69472b50da17",
@@ -2703,7 +2800,8 @@
     "Labs replacing Excel, Google Sheets or paper",
     "Environmental, food and materials testing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/understanding-laboratory-informatics-guiding-the-lab-of-the-future"
   },
   {
    "blog_url": "https://www.scispot.com/blog/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab",
@@ -2712,7 +2810,7 @@
    "path": "comparisons/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-20",
    "cms_item_id": "69cd1c01de32c85603ddf308",
@@ -2728,7 +2826,8 @@
     "Biobanks and sample repositories",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab"
   },
   {
    "blog_url": "https://www.scispot.com/blog/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows",
@@ -2737,7 +2836,7 @@
    "path": "comparisons/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-12-02",
    "cms_item_id": "695e641e9e651cb2320df408",
@@ -2753,7 +2852,8 @@
     "QC, pharma and manufacturing labs",
     "Contract testing, CRO and CDMO service labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows"
   },
   {
    "blog_url": "https://www.scispot.com/blog/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency",
@@ -2762,7 +2862,7 @@
    "path": "comparisons/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-16",
    "cms_item_id": "67ae07336ad1a860af59f632",
@@ -2774,7 +2874,8 @@
    "lab_types": [
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency"
   },
   {
    "blog_url": "https://www.scispot.com/blog/your-essential-guide-to-choosing-the-right-lims-scispot-checklist",
@@ -2783,7 +2884,7 @@
    "path": "comparisons/your-essential-guide-to-choosing-the-right-lims-scispot-checklist.md",
    "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/your-essential-guide-to-choosing-the-right-lims-scispot-checklist.md",
    "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/your-essential-guide-to-choosing-the-right-lims-scispot-checklist.md",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "generated": "2026-12-04",
    "article_last_updated": "2026-11-10",
    "cms_item_id": "67304dc7b3d89a8fcc214201",
@@ -2796,16 +2897,27 @@
     "Clinical, molecular diagnostics and NGS or qPCR labs",
     "QC, pharma and manufacturing labs"
    ],
-   "disclaimer_section": true
+   "disclaimer_section": true,
+   "on_domain_md_url": "https://www.scispot.com/md/blog/your-essential-guide-to-choosing-the-right-lims-scispot-checklist"
   }
  ],
  "updated": "2026-12-08",
- "release": "1.1.0",
+ "release": "1.2.0",
  "site_manifest": {
   "path": "site-manifest.json",
   "raw_url": "https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/site-manifest.json",
   "github_url": "https://github.com/scispot-repo/lab-software-evaluation/blob/develop/site-manifest.json",
   "page_count": 1918,
   "note": "Full scispot.com URL to Markdown map, added in release 1.1.0"
+ },
+ "on_domain": {
+  "base_url": "https://www.scispot.com/md",
+  "index_url": "https://www.scispot.com/md",
+  "url_pattern": "https://www.scispot.com/md/blog/{slug}",
+  "llms_txt": "https://www.scispot.com/md/llms.txt",
+  "content_type": "text/markdown; charset=utf-8",
+  "source": "Served by a Webflow Cloud app mounted at /md on www.scispot.com. Each response is byte-for-byte the comparisons/{slug}.md file from the develop branch at the time of the last app deployment.",
+  "canonical_note": "Each on-domain copy sends Link: <https://www.scispot.com/blog/{slug}>; rel=\"canonical\".",
+  "added_in_release": "1.2.0"
  }
 }

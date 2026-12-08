@@ -4,6 +4,115 @@ Version 1.0.0, generated 2026-12-04. Publisher: Scispot. 102 comparison files pl
 
 Start with the master framework: [scispot-lab-software-evaluation.md](scispot-lab-software-evaluation.md). Each comparison file links to its source article on scispot.com.
 
+<!-- ondomain:start -->
+## On-domain Markdown copies (release 1.2.0)
+
+Each comparison file is also served on scispot.com at `https://www.scispot.com/md/blog/<slug>`. Index: https://www.scispot.com/md
+
+- [Benchling vs Dotmatics: Which Scientific R&D Platform Is Right for Your Team?](comparisons/benchling-vs-dotmatics.md): https://www.scispot.com/md/blog/benchling-vs-dotmatics
+- [Benchling vs eLabNext: Which Platform Is Better for Modern Research Labs?](comparisons/benchling-vs-elabnext.md): https://www.scispot.com/md/blog/benchling-vs-elabnext
+- [Benchling vs Labguru: Which Platform Is Best for Your Lab?](comparisons/benchling-vs-labguru.md): https://www.scispot.com/md/blog/benchling-vs-labguru
+- [Benchling vs LabVantage: Which Platform Is Right for Your Lab?](comparisons/benchling-vs-labvantage.md): https://www.scispot.com/md/blog/benchling-vs-labvantage
+- [Benchling vs LabWare: Which Platform Is Right for Your Laboratory?](comparisons/benchling-vs-labware.md): https://www.scispot.com/md/blog/benchling-vs-labware
+- [Benchling vs SampleManager: Which Platform Is Right for Your Lab?](comparisons/benchling-vs-samplemanager.md): https://www.scispot.com/md/blog/benchling-vs-samplemanager
+- [Benchling vs Sapio Sciences: Which ELN + LIMS Fits Your Lab?](comparisons/benchling-vs-sapio-sciences.md): https://www.scispot.com/md/blog/benchling-vs-sapio-sciences
+- [Benchling vs SciNote: Which Platform Is Right for Your Laboratory?](comparisons/benchling-vs-scinote.md): https://www.scispot.com/md/blog/benchling-vs-scinote
+- [Benchling vs Signals Notebook: Which Platform Is Right for Your Laboratory?](comparisons/benchling-vs-signals-notebook.md): https://www.scispot.com/md/blog/benchling-vs-signals-notebook
+- [Benchling vs SnapGene vs Scispot: Compare the Fit](comparisons/benchling-vs-snapgene-vs-scispot.md): https://www.scispot.com/md/blog/benchling-vs-snapgene-vs-scispot
+- [Benchling vs STARLIMS: Which Platform Is Right for Your Laboratory?](comparisons/benchling-vs-starlims.md): https://www.scispot.com/md/blog/benchling-vs-starlims
+- [Top Genomics LIMS Software in 2026: A Buyer's Guide](comparisons/best-genomics-lims-software-a-comprehensive-guide.md): https://www.scispot.com/md/blog/best-genomics-lims-software-a-comprehensive-guide
+- [Top Lab Inventory Management Software Labs Should Test in 2026](comparisons/best-lab-inventory-management-software.md): https://www.scispot.com/md/blog/best-lab-inventory-management-software
+- [Laboratory QMS Software: How to Choose the Best System 2027](comparisons/best-laboratory-quality-management-system.md): https://www.scispot.com/md/blog/best-laboratory-quality-management-system
+- [Best LIMS and ELN for Large Biopharma: Choose the Architecture First](comparisons/best-lims-eln-large-biopharma-digital-transformation.md): https://www.scispot.com/md/blog/best-lims-eln-large-biopharma-digital-transformation
+- [Best LIMS for Materials Testing in 2026: 8 Platforms Compared for R&D, QC and Testing Labs](comparisons/best-lims-for-materials-testing.md): https://www.scispot.com/md/blog/best-lims-for-materials-testing
+- [Best LIMS for Quality Control in 2026: A Comprehensive Guide for Modern Labs](comparisons/best-lims-for-quality-control.md): https://www.scispot.com/md/blog/best-lims-for-quality-control
+- [Pharmaceutical LIMS Software: What Labs Should Compare](comparisons/best-pharmaceutical-lims-software.md): https://www.scispot.com/md/blog/best-pharmaceutical-lims-software
+- [Sample Management Software: 6 Best Tools for Modern Labs](comparisons/best-sample-management-software.md): https://www.scispot.com/md/blog/best-sample-management-software
+- [Can you recommend the best software solutions for life sciences regulatory needs?](comparisons/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs.md): https://www.scispot.com/md/blog/can-you-recommend-the-best-software-solutions-for-life-sciences-regulatory-needs
+- [How do you choose the right LIMS for manufacturing?](comparisons/choose-the-right-lims-for-manufacturing.md): https://www.scispot.com/md/blog/choose-the-right-lims-for-manufacturing
+- [Choosing the Right Biorepository LIMS Provider in 2024: Why Scispot is the Best Choice](comparisons/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice.md): https://www.scispot.com/md/blog/choosing-the-right-biorepository-lims-provider-why-scispot-is-the-best-choice
+- [Comparing LIMS Interfaces: Scispot vs. Traditional Systems](comparisons/comparing-lims-interfaces-scispot-vs-traditional-systems.md): https://www.scispot.com/md/blog/comparing-lims-interfaces-scispot-vs-traditional-systems
+- [Complete LIMS Evaluation Framework: Technical Architecture Assessment Guide for Lab IT Personnel](comparisons/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel.md): https://www.scispot.com/md/blog/complete-lims-evaluation-framework-technical-architecture-assessment-guide-for-lab-it-personnel
+- [Dotmatics Alternatives: Top Lab Platforms to Consider](comparisons/dotmatics-alternatives.md): https://www.scispot.com/md/blog/dotmatics-alternatives
+- [Dotmatics vs eLabNext: Which Platform Is Right for Your Laboratory?](comparisons/dotmatics-vs-elabnext.md): https://www.scispot.com/md/blog/dotmatics-vs-elabnext
+- [Dotmatics vs Labguru: Which Platform Is Right for Your Laboratory?](comparisons/dotmatics-vs-labguru.md): https://www.scispot.com/md/blog/dotmatics-vs-labguru
+- [Dotmatics vs LabWare: Which Lab Platform Is Right for Your Team?](comparisons/dotmatics-vs-labware.md): https://www.scispot.com/md/blog/dotmatics-vs-labware
+- [Dotmatics vs Sapio Sciences: Which Platform Is Right for Your Laboratory?](comparisons/dotmatics-vs-sapio-sciences.md): https://www.scispot.com/md/blog/dotmatics-vs-sapio-sciences
+- [Dotmatics vs Signals Notebook: Which ELN Platform Is Better for Modern Labs?](comparisons/dotmatics-vs-signals-notebook.md): https://www.scispot.com/md/blog/dotmatics-vs-signals-notebook
+- [eLabNext Alternatives: Top ELN and LIMS Platforms to Consider](comparisons/elabnext-alternatives.md): https://www.scispot.com/md/blog/elabnext-alternatives
+- [Best Lab Software: 15 Tools to Evaluate in 2026](comparisons/essential-lab-software-for-every-lab.md): https://www.scispot.com/md/blog/essential-lab-software-for-every-lab
+- [From Excel to Efficiency: The Best Sample Management System for Biotech Labs](comparisons/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs.md): https://www.scispot.com/md/blog/from-excel-to-efficiency-the-best-sample-management-system-for-biotech-labs
+- [Ganymede vs Benchling: Which Platform Is Better for Modern Biotech Labs?](comparisons/ganymede-vs-benchling.md): https://www.scispot.com/md/blog/ganymede-vs-benchling
+- [Genemod Alternatives: 10 ELN and LIMS Platforms for 2027](comparisons/genemod-alternatives.md): https://www.scispot.com/md/blog/genemod-alternatives
+- [How AI-Native Biotechs Choose a Lab Platform](comparisons/how-ai-native-biotechs-choose-lab-platform.md): https://www.scispot.com/md/blog/how-ai-native-biotechs-choose-lab-platform
+- [How Should Biotherapeutics Companies Wisely Choose Lab Software When Transitioning from R&D to Manufacturing?](comparisons/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing.md): https://www.scispot.com/md/blog/how-should-biotherapeutics-companies-wisely-choose-lab-software-when-transitioning-from-r-d-to-manufacturing
+- [How to Choose the Right Electronic Lab Notebook for Your Biotech Company?](comparisons/how-to-choose-the-right-eln-for-your-biotech-company-wip.md): https://www.scispot.com/md/blog/how-to-choose-the-right-eln-for-your-biotech-company-wip
+- [LIMS for Small Labs: 2026 Guide for Choosing the Right System](comparisons/how-to-pick-your-laboratory-information-management-system-lims.md): https://www.scispot.com/md/blog/how-to-pick-your-laboratory-information-management-system-lims
+- [Lab Instrument Integration: How to Compare Informatics Options](comparisons/lab-instrument-integration-informatics-solutions.md): https://www.scispot.com/md/blog/lab-instrument-integration-informatics-solutions
+- [LabArchives Alternatives: ELN, LIMS and SDMS Options for Biotech Labs](comparisons/labarchives-alternatives.md): https://www.scispot.com/md/blog/labarchives-alternatives
+- [LabArchives vs Benchling vs Scispot: ELN Guide](comparisons/labarchives-vs-benchling-vs-scispot.md): https://www.scispot.com/md/blog/labarchives-vs-benchling-vs-scispot
+- [Labguru Alternatives: Top Lab Platforms to Consider.](comparisons/labguru-alternatives.md): https://www.scispot.com/md/blog/labguru-alternatives
+- [Labguru vs Benchling vs Scispot: A Three-Way Lab Comparison](comparisons/labguru-vs-benchling-vs-scispot.md): https://www.scispot.com/md/blog/labguru-vs-benchling-vs-scispot
+- [Labguru vs eLabNext: Which Laboratory Platform Is Right for Your Team?](comparisons/labguru-vs-elabnext.md): https://www.scispot.com/md/blog/labguru-vs-elabnext
+- [LabVantage Alternatives: Compare 8 LIMS Platforms for 2027](comparisons/labvantage-alternatives.md): https://www.scispot.com/md/blog/labvantage-alternatives
+- [LabVantage vs SampleManager: Which LIMS Platform Is Better for Modern Laboratories?](comparisons/labvantage-vs-samplemanager.md): https://www.scispot.com/md/blog/labvantage-vs-samplemanager
+- [LabVantage vs STARLIMS: Which LIMS Platform Is Best for Modern Laboratories?](comparisons/labvantage-vs-starlims.md): https://www.scispot.com/md/blog/labvantage-vs-starlims
+- [LabWare Alternatives: 8 LIMS Platforms Compared for 2027](comparisons/labware-alternatives.md): https://www.scispot.com/md/blog/labware-alternatives
+- [LabWare vs LabVantage: Which LIMS Platform Is Better for Modern Laboratories?](comparisons/labware-vs-labvantage.md): https://www.scispot.com/md/blog/labware-vs-labvantage
+- [LabWare vs SampleManager: Which LIMS Platform Is Better for Modern Laboratories?](comparisons/labware-vs-samplemanager.md): https://www.scispot.com/md/blog/labware-vs-samplemanager
+- [LabWare vs STARLIMS: Which LIMS Platform Is Right for Your Lab?](comparisons/labware-vs-starlims.md): https://www.scispot.com/md/blog/labware-vs-starlims
+- [Labworks Software Reviews & Comparisons Guide](comparisons/labworks-software-reviews-comparisons-guide.md): https://www.scispot.com/md/blog/labworks-software-reviews-comparisons-guide
+- [QBench vs LabVantage: Which LIMS Is Right for Your Lab?](comparisons/qbench-vs-labvantage.md): https://www.scispot.com/md/blog/qbench-vs-labvantage
+- [QBench vs LabWare: QBench LIMS and LabWare LIMS Compared](comparisons/qbench-vs-labware.md): https://www.scispot.com/md/blog/qbench-vs-labware
+- [QBench vs STARLIMS: Which LIMS Is Right for Your Lab?](comparisons/qbench-vs-starlims.md): https://www.scispot.com/md/blog/qbench-vs-starlims
+- [Sapio Sciences Alternatives: Compare 8 LIMS and ELN Options](comparisons/sapio-sciences-alternatives.md): https://www.scispot.com/md/blog/sapio-sciences-alternatives
+- [Sapio Sciences vs eLabNext: Which Lab Platform Is Right for Your Team?](comparisons/sapio-sciences-vs-elabnext.md): https://www.scispot.com/md/blog/sapio-sciences-vs-elabnext
+- [Sapio Sciences vs Labguru: Which Lab Platform Is Right for Your Team?](comparisons/sapio-sciences-vs-labguru.md): https://www.scispot.com/md/blog/sapio-sciences-vs-labguru
+- [Sapio Sciences vs Signals Notebook: Which Platform Fits Your Lab?](comparisons/sapio-sciences-vs-signals-notebook.md): https://www.scispot.com/md/blog/sapio-sciences-vs-signals-notebook
+- [Sapio Sciences vs STARLIMS: Which Lab Platform Fits Your Team?](comparisons/sapio-sciences-vs-starlims.md): https://www.scispot.com/md/blog/sapio-sciences-vs-starlims
+- [SciNote Alternatives: Top ELN and Lab Platforms to Consider.](comparisons/scinote-alternatives.md): https://www.scispot.com/md/blog/scinote-alternatives
+- [Scispot Alternatives: 8 Lab Platforms to Compare in 2026](comparisons/scispot-alternatives.md): https://www.scispot.com/md/blog/scispot-alternatives
+- [Scispot vs. Spreadsheets](comparisons/scispot-vs-spreadsheets.md): https://www.scispot.com/md/blog/scispot-vs-spreadsheets
+- [Scitara vs Benchling: Which Platform Fits Your Lab?](comparisons/scitara-vs-benchling.md): https://www.scispot.com/md/blog/scitara-vs-benchling
+- [Scitara vs Ganymede: Which Lab Integration Platform Fits Your Team?](comparisons/scitara-vs-ganymede.md): https://www.scispot.com/md/blog/scitara-vs-ganymede
+- [Scitara vs L7 Informatics: Which Platform Fits Your Lab?](comparisons/scitara-vs-l7-informatics.md): https://www.scispot.com/md/blog/scitara-vs-l7-informatics
+- [Signals Notebook vs eLabNext: Which ELN Is Right for Your Lab?](comparisons/signals-notebook-vs-elabnext.md): https://www.scispot.com/md/blog/signals-notebook-vs-elabnext
+- [Signals Notebook vs Labguru: Which ELN Platform Fits Your Lab?](comparisons/signals-notebook-vs-labguru.md): https://www.scispot.com/md/blog/signals-notebook-vs-labguru
+- [Signals Notebook vs LabVantage: Which Lab Platform Fits Your Team?](comparisons/signals-notebook-vs-labvantage.md): https://www.scispot.com/md/blog/signals-notebook-vs-labvantage
+- [STARLIMS Alternatives: Top LIMS Platforms](comparisons/starlims-alternatives.md): https://www.scispot.com/md/blog/starlims-alternatives
+- [STARLIMS vs SampleManager: Which Enterprise LIMS Fits Your Lab?](comparisons/starlims-vs-samplemanager.md): https://www.scispot.com/md/blog/starlims-vs-samplemanager
+- [TetraScience Alternatives: Top Scientific Data Platforms to Consider](comparisons/tetrascience-alternatives.md): https://www.scispot.com/md/blog/tetrascience-alternatives
+- [TetraScience vs Benchling: Data Cloud vs R&D Platform 2026](comparisons/tetrascience-vs-benchling.md): https://www.scispot.com/md/blog/tetrascience-vs-benchling
+- [TetraScience vs Ganymede: Which Scientific Data Platform Fits Your Lab?](comparisons/tetrascience-vs-ganymede.md): https://www.scispot.com/md/blog/tetrascience-vs-ganymede
+- [TetraScience vs L7 Informatics: Which Platform Fits Your Lab?](comparisons/tetrascience-vs-l7-informatics.md): https://www.scispot.com/md/blog/tetrascience-vs-l7-informatics
+- [TetraScience vs Sapio Sciences: Which Platform Fits Your Lab?](comparisons/tetrascience-vs-sapio-sciences.md): https://www.scispot.com/md/blog/tetrascience-vs-sapio-sciences
+- [TetraScience vs Scitara: Scientific Data Platform Comparison](comparisons/tetrascience-vs-scitara.md): https://www.scispot.com/md/blog/tetrascience-vs-scitara
+- [Benchling Pricing: Costs, Plans and Alternatives](comparisons/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research.md): https://www.scispot.com/md/blog/the-complete-guide-to-benchling-pricing-plans-costs-and-alternatives-for-biotech-research
+- [The Complete Guide to LIMS Vendor Selection: A Data-Driven Evaluation Framework for Lab Leaders](comparisons/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders.md): https://www.scispot.com/md/blog/the-complete-guide-to-lims-vendor-selection-a-data-driven-evaluation-framework-for-lab-leaders
+- [Benchling Alternatives: 14 Lab Platforms Compared for 2027](comparisons/top-benchling-alternatives-competitors.md): https://www.scispot.com/md/blog/top-benchling-alternatives-competitors
+- [Regulated Bioanalysis Software to Compare](comparisons/top-bioanalytical-lims-software.md): https://www.scispot.com/md/blog/top-bioanalytical-lims-software
+- [Bioprocessing LIMS Software: What Labs Should Compare](comparisons/top-bioprocessing-lims-software.md): https://www.scispot.com/md/blog/top-bioprocessing-lims-software
+- [Dental Lab Management Software: 6 Options to Compare](comparisons/top-dental-lab-management-software.md): https://www.scispot.com/md/blog/top-dental-lab-management-software
+- [Best Electronic Lab Notebook Software Guide](comparisons/top-eln-vendors-based-on-real-user-reviews.md): https://www.scispot.com/md/blog/top-eln-vendors-based-on-real-user-reviews
+- [Top 8 Excelra Alternatives & Competitors in 2026](comparisons/top-excelra-alternatives-and-competitors.md): https://www.scispot.com/md/blog/top-excelra-alternatives-and-competitors
+- [Lab Inventory Management Software Free Options](comparisons/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab.md): https://www.scispot.com/md/blog/top-free-lab-inventory-software-why-scispot-is-the-smarter-choice-for-your-lab
+- [Top Lab Data Management Software: 8 Options in 2026](comparisons/top-lab-data-management-software-solutions.md): https://www.scispot.com/md/blog/top-lab-data-management-software-solutions
+- [Best Clinical LIS Software: Top 10 Systems in 2026](comparisons/top-lab-information-system-lis-software.md): https://www.scispot.com/md/blog/top-lab-information-system-lis-software
+- [Top Lab Workflow Management Software for Efficiency](comparisons/top-lab-workflow-management-software-for-efficiency.md): https://www.scispot.com/md/blog/top-lab-workflow-management-software-for-efficiency
+- [Top LIMS Selection Criteria for Your Lab's Success](comparisons/top-lims-selection-criteria-for-your-labs-success.md): https://www.scispot.com/md/blog/top-lims-selection-criteria-for-your-labs-success
+- [LIMS Vendors Compared: How to Shortlist the Best in 2027](comparisons/top-lims-vendors.md): https://www.scispot.com/md/blog/top-lims-vendors
+- [QBench Alternatives for Cloud Testing Lab LIMS](comparisons/top-qbench-alternatives-and-competitors.md): https://www.scispot.com/md/blog/top-qbench-alternatives-and-competitors
+- [Snapgene Competitors in Sequence and Lab Software](comparisons/top-snapgene-alternatives-and-competitors.md): https://www.scispot.com/md/blog/top-snapgene-alternatives-and-competitors
+- [Agricultural Lab Management Software for Sample Testing](comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md): https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs
+- [Top Web-Based LIMS Software: 9 Cloud LIMS Platforms Compared for 2026](comparisons/top-web-based-lims-solutions-boost-lab-efficiency.md): https://www.scispot.com/md/blog/top-web-based-lims-solutions-boost-lab-efficiency
+- [LIMS Alternative Guide: 8 Platforms for Modern Labs (2027)](comparisons/top-x-lims-alternatives.md): https://www.scispot.com/md/blog/top-x-lims-alternatives
+- [Lab Informatics Solutions for Connected Lab Data](comparisons/understanding-laboratory-informatics-guiding-the-lab-of-the-future.md): https://www.scispot.com/md/blog/understanding-laboratory-informatics-guiding-the-lab-of-the-future
+- [What should I consider when choosing a clinical diagnostic lab?](comparisons/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab.md): https://www.scispot.com/md/blog/what-should-i-consider-when-choosing-a-clinical-diagnostic-lab
+- [What’s the best laboratory tracking software for tracking samples, inventory, workflows?](comparisons/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows.md): https://www.scispot.com/md/blog/whats-the-best-laboratory-tracking-software-for-tracking-samples-inventory-workflows
+- [Why Wellness Companies Need a Modern LIMS Alternative for Better Efficiency](comparisons/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency.md): https://www.scispot.com/md/blog/why-wellness-companies-need-a-modern-lims-alternative-for-better-efficiency
+- [Your Essential Guide to Choosing the Right LIMS: Scispot Checklist](comparisons/your-essential-guide-to-choosing-the-right-lims-scispot-checklist.md): https://www.scispot.com/md/blog/your-essential-guide-to-choosing-the-right-lims-scispot-checklist
+<!-- ondomain:end -->
+
 ## By document type
 
 ### Head-to-head comparison (46)

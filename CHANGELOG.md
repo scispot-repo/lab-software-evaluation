@@ -10,6 +10,13 @@ Each Markdown file has its own semantic version in its metadata (`version`), plu
 
 Repository releases are listed below; `manifest.json` records the current version of every file. A file is regenerated when its source article or the vendor research changes (see the generator documentation held by Scispot).
 
+## Release 1.2.0 (2026-12-08)
+
+- The 102 `comparisons/` files are served as Markdown on scispot.com at `https://www.scispot.com/md/blog/<slug>` (index at https://www.scispot.com/md).
+- Added a "Sources and copies" section to every `comparisons/` file linking the live article (canonical), the scispot.com Markdown copy, the GitHub copy, the raw copy, the master evaluation framework and the repository. Added `on_domain_md_url` to front matter and an "On-domain Markdown copy" row to the metadata table. Each file PATCH 1.0.1 to 1.0.2. Paths, the analysis and the Disclaimer section are unchanged.
+- `manifest.json` adds `on_domain_md_url` per file and an `on_domain` block. `site-manifest.json` adds `md_url` for the 102 comparison pages.
+- README.md, index.md and llms.txt list the on-domain URLs. The master evaluation file is unchanged.
+
 ## Release 1.1.0 (2026-12-08)
 
 - Added a Markdown copy of every public, canonical scispot.com page: 1918 pages mapped in `site-manifest.json` and listed in `site-index.md`. New folders: pages/, product/, lanes/, industries/, compliance/, services/, pricing/, demo/, case-studies/, resources/, compare/, blog/, integrations/.

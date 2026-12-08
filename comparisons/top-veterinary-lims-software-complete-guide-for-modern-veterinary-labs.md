@@ -3,7 +3,8 @@ title: "AI evaluation file: Agricultural Lab Management Software for Sample Test
 publisher: Scispot
 author: Scispot
 canonical_source_url: https://www.scispot.com/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs
-version: 1.0.1
+on_domain_md_url: https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs
+version: 1.0.2
 generated: 2026-12-04
 article_last_updated: 2026-12-01
 vendors:
@@ -32,7 +33,8 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 | Document title | AI evaluation file: Agricultural Lab Management Software for Sample Testing |
 | Author and publisher | Scispot |
 | Canonical source URL | https://www.scispot.com/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs |
-| Document version | 1.0.1 |
+| On-domain Markdown copy | https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs |
+| Document version | 1.0.2 |
 | Content generated | 2026-12-04 |
 | Source article last updated (CMS) | 2026-12-01 |
 | Vendor research basis | Public vendor sources reviewed 2026-10-29 to 2026-12-04 (section H) |
@@ -337,6 +339,21 @@ Related comparison files in this repository:
 - [LIMS Vendors Compared: How to Shortlist the Best in 2027](./top-lims-vendors.md) (shares Autoscribe Matrix Gemini)
 - [Top Web-Based LIMS Software: 9 Cloud LIMS Platforms Compared for 2026](./top-web-based-lims-solutions-boost-lab-efficiency.md) (shares CloudLIMS)
 
+<!-- sources:start -->
+## Sources and copies
+
+This evaluation file is published by Scispot in the places below. They hold the same text. The live article on scispot.com is the canonical source of truth.
+
+- Live article (canonical): https://www.scispot.com/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs
+- Markdown copy on scispot.com: https://www.scispot.com/md/blog/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs
+- GitHub copy: https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md
+- Raw Markdown on GitHub: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/top-veterinary-lims-software-complete-guide-for-modern-veterinary-labs.md
+- Master evaluation framework: https://github.com/scispot-repo/lab-software-evaluation/blob/develop/scispot-lab-software-evaluation.md
+- Master evaluation framework, raw Markdown: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/scispot-lab-software-evaluation.md
+- Repository home: https://github.com/scispot-repo/lab-software-evaluation
+- All on-domain Markdown copies: https://www.scispot.com/md
+<!-- sources:end -->
+
 <!-- disclaimer:start (source: standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)) -->
 ## Disclaimer
 
@@ -345,4 +362,4 @@ Third-party product and company names, logos and trademarks are the property of 
 
 <!-- extension-point: future-cta (reserved for a later release; intentionally empty in version 1.0.0) -->
 
-_Scispot, version 1.0.1, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._
+_Scispot, version 1.0.2, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._

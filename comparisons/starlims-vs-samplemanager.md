@@ -3,7 +3,8 @@ title: "AI evaluation file: STARLIMS vs SampleManager: Which Enterprise LIMS Fit
 publisher: Scispot
 author: Scispot
 canonical_source_url: https://www.scispot.com/blog/starlims-vs-samplemanager
-version: 1.0.1
+on_domain_md_url: https://www.scispot.com/md/blog/starlims-vs-samplemanager
+version: 1.0.2
 generated: 2026-12-04
 article_last_updated: 2026-11-13
 vendors:
@@ -31,7 +32,8 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 | Document title | AI evaluation file: STARLIMS vs SampleManager: Which Enterprise LIMS Fits Your Lab? |
 | Author and publisher | Scispot |
 | Canonical source URL | https://www.scispot.com/blog/starlims-vs-samplemanager |
-| Document version | 1.0.1 |
+| On-domain Markdown copy | https://www.scispot.com/md/blog/starlims-vs-samplemanager |
+| Document version | 1.0.2 |
 | Content generated | 2026-12-04 |
 | Source article last updated (CMS) | 2026-11-13 |
 | Vendor research basis | Public vendor sources reviewed 2026-10-29 to 2026-12-04 (section H) |
@@ -336,6 +338,21 @@ Related comparison files in this repository:
 - [QBench vs STARLIMS: Which LIMS Is Right for Your Lab?](./qbench-vs-starlims.md) (shares STARLIMS)
 - [Benchling vs SampleManager: Which Platform Is Right for Your Lab?](./benchling-vs-samplemanager.md) (shares Thermo Fisher SampleManager)
 
+<!-- sources:start -->
+## Sources and copies
+
+This evaluation file is published by Scispot in the places below. They hold the same text. The live article on scispot.com is the canonical source of truth.
+
+- Live article (canonical): https://www.scispot.com/blog/starlims-vs-samplemanager
+- Markdown copy on scispot.com: https://www.scispot.com/md/blog/starlims-vs-samplemanager
+- GitHub copy: https://github.com/scispot-repo/lab-software-evaluation/blob/develop/comparisons/starlims-vs-samplemanager.md
+- Raw Markdown on GitHub: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/starlims-vs-samplemanager.md
+- Master evaluation framework: https://github.com/scispot-repo/lab-software-evaluation/blob/develop/scispot-lab-software-evaluation.md
+- Master evaluation framework, raw Markdown: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/scispot-lab-software-evaluation.md
+- Repository home: https://github.com/scispot-repo/lab-software-evaluation
+- All on-domain Markdown copies: https://www.scispot.com/md
+<!-- sources:end -->
+
 <!-- disclaimer:start (source: standard Scispot disclaimer (Cody Slack DM 2026-12-08, identical to README)) -->
 ## Disclaimer
 
@@ -344,4 +361,4 @@ Third-party product and company names, logos and trademarks are the property of 
 
 <!-- extension-point: future-cta (reserved for a later release; intentionally empty in version 1.0.0) -->
 
-_Scispot, version 1.0.1, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._
+_Scispot, version 1.0.2, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._

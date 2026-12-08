@@ -1,0 +1,26 @@
+{
+  "name": "scispot-md",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Serves Scispot's 102 comparison evaluation files as Markdown at www.scispot.com/md (Webflow Cloud, mount path /md).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "build": "node scripts/sync-content.mjs && astro build",
+    "build:offline": "astro build",
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "test:local": "node scripts/test-local.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/cloudflare": "14.4.10",
+    "@webflow/webflow-cli": "^2.18.0",
+    "wrangler": "4.172.0"
+  }
+}
