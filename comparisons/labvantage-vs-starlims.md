@@ -397,6 +397,6 @@ This evaluation file is published by Scispot in the places below. They hold the 
 Third-party product and company names, logos and trademarks are the property of their respective owners and are used for identification only. Scispot.io Inc. is not affiliated with, endorsed by, or sponsored by any vendor mentioned. Information is based on publicly available sources as of November 2026 and may change; verify details directly with each vendor.
 <!-- disclaimer:end -->
 
-<!-- extension-point: future-cta (reserved for a later release; intentionally empty in version 1.0.0) -->
+<!-- extension-point: future-cta (reserved for a later release; intentionally empty in version 1.0.2) -->
 
 _Scispot, version 1.0.2, generated 2026-12-04. Free to read and use with AI assistants with attribution to Scispot. Not open-source licensed._
