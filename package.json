@@ -1,7 +1,7 @@
 {
   "name": "scispot-md",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Serves Scispot's 102 comparison evaluation files as Markdown at www.scispot.com/md (Webflow Cloud, mount path /md).",
   "type": "module",
   "engines": {

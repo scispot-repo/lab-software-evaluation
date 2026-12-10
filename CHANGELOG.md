@@ -10,6 +10,10 @@ Each Markdown file has its own semantic version in its metadata (`version`), plu
 
 Repository releases are listed below; `manifest.json` records the current version of every file. A file is regenerated when its source article or the vendor research changes (see the generator documentation held by Scispot).
 
+## Metadata correction (2026-12-10)
+
+- No new release and no content change. Corrected stale version numbers so every file states its current version: the reserved call to action comment in the 102 `comparisons/` files now says version 1.0.2 (it said 1.0.0), and index.md, README.md and package.json now give the current repository release as 1.2.0 (they said 1.0.0). File versions stay 1.0.2, the master framework stays 2.0.0 and the repository release stays 1.2.0.
+
 ## Release 1.2.0 (2026-12-08)
 
 - The 102 `comparisons/` files are served as Markdown on scispot.com at `https://www.scispot.com/md/blog/<slug>` (index at https://www.scispot.com/md).

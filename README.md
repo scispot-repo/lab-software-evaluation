@@ -91,7 +91,7 @@ Free to read and use with AI assistants with attribution to Scispot. Not open-so
 
 ## Versioning
 
-Each file carries its own version in its metadata (semantic versioning per file) and a generated date. See [CHANGELOG.md](CHANGELOG.md). Current release: 1.0.0, generated 2026-12-04.
+Each file carries its own version in its metadata (semantic versioning per file) and a generated date. See [CHANGELOG.md](CHANGELOG.md). Current release: 1.2.0, updated 2026-12-08.
 
 ## Learn more
 

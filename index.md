@@ -1,6 +1,6 @@
 # Index: Scispot lab software evaluation files
 
-Version 1.0.0, generated 2026-12-04. Publisher: Scispot. 102 comparison files plus the master framework. Machine-readable version: [manifest.json](manifest.json). Plain-text map for AI crawlers: [llms.txt](llms.txt).
+Release 1.2.0, updated 2026-12-08. Publisher: Scispot. 102 comparison files plus the master framework. Machine-readable version: [manifest.json](manifest.json). Plain-text map for AI crawlers: [llms.txt](llms.txt).
 
 Start with the master framework: [scispot-lab-software-evaluation.md](scispot-lab-software-evaluation.md). Each comparison file links to its source article on scispot.com.
 
