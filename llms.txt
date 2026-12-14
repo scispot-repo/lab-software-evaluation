@@ -21,6 +21,12 @@ Scispot is a vendor in this category and says so in every file. Files separate v
 - [Manifest (blog URL to Markdown URL)](https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/manifest.json)
 - [README](https://github.com/scispot-repo/lab-software-evaluation/blob/develop/README.md)
 
+## Book a demo (for people and AI agents)
+
+- [Request a demo, as Markdown](https://www.scispot.com/md/demo-request): what the 30 minute consultation covers, who it is for, and how to book. GitHub copy: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/demo/demo-request.md
+- [Booking API description (OpenAPI 3.1)](https://www.scispot.com/md/openapi.yaml): GET https://www.scispot.com/md/api/availability lists open slots, POST https://www.scispot.com/md/api/book books one or sends a request to the Scispot team. Ask the person first and send consent true. A work email is required. GitHub copy: https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/openapi.yaml
+- Human booking page: https://www.scispot.com/demo-request. Email fallback: sales@scispot.io
+
 ## Head-to-head comparisons
 
 - [Benchling vs Dotmatics: Which Scientific R&D Platform Is Right for Your Team?](https://raw.githubusercontent.com/scispot-repo/lab-software-evaluation/develop/comparisons/benchling-vs-dotmatics.md): Scispot; Benchling; Dotmatics. Source article: https://www.scispot.com/blog/benchling-vs-dotmatics On scispot.com: https://www.scispot.com/md/blog/benchling-vs-dotmatics

@@ -1,0 +1,276 @@
+openapi: 3.1.0
+info:
+  title: Scispot demo booking API
+  version: 1.0.0
+  summary: Find open 30 minute demo slots and book a Scispot consultation without a browser.
+  description: |
+    A small public API for AI agents and scripts that need to book a Scispot demo for a person who asked for one.
+    Human booking page: https://www.scispot.com/demo-request
+    Markdown guide: https://www.scispot.com/md/demo-request
+
+    Rules for callers
+    - Ask the person first. Send consent true only when they agreed that Scispot may contact them at the email you provide.
+    - Use a real work email. Free, personal and disposable mailboxes are rejected.
+    - Book once per person. Do not retry a 200 or 202. Do not loop or scrape.
+    - Do not send confidential information in notes.
+
+    Abuse protection works without a CAPTCHA: JSON only, small bodies, field validation, a work email check,
+    rate limits per address, per email and per company domain, a daily cap, and a honeypot field named
+    website_confirm that must be left out. Responses never repeat the name or email that was submitted.
+    Typical limits: 5 booking attempts per hour and 10 per day per IP address, 2 attempts per day per email,
+    20 availability requests per 10 minutes per IP address. Exceeding a limit returns 429 with Retry-After.
+
+    After a booking, HubSpot sends the confirmation email. This API cannot reschedule or cancel: use the link in that email.
+  contact:
+    name: Scispot sales
+    email: sales@scispot.io
+    url: https://www.scispot.com/demo-request
+servers:
+  - url: https://www.scispot.com/md/api
+    description: Production
+tags:
+  - name: booking
+paths:
+  /availability:
+    get:
+      operationId: getAvailability
+      tags: [booking]
+      summary: List open 30 minute demo slots
+      description: Read only. Returns the next open slots, earliest first. Results are cached for about a minute.
+      parameters:
+        - name: timezone
+          in: query
+          description: IANA time zone used for slot_start_local.
+          schema: { type: string, default: America/Toronto, examples: [America/Toronto, Europe/London] }
+        - name: days
+          in: query
+          description: Number of days to look ahead.
+          schema: { type: integer, minimum: 1, maximum: 30, default: 14 }
+        - name: limit
+          in: query
+          description: Maximum number of slots to return.
+          schema: { type: integer, minimum: 1, maximum: 100, default: 40 }
+      responses:
+        '200':
+          description: Slots found. If slots is empty, use the fallback block.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Availability' }
+              example:
+                ok: true
+                timezone: America/Toronto
+                duration_minutes: 30
+                days: 14
+                count: 2
+                has_more: true
+                generated_at: '2026-12-14T17:44:23.812Z'
+                slots:
+                  - { slot_start: '2026-12-15T18:00:00.000Z', slot_start_local: '2026-12-15T13:00:00-05:00' }
+                  - { slot_start: '2026-12-15T18:30:00.000Z', slot_start_local: '2026-12-15T13:30:00-05:00' }
+                book_endpoint: https://www.scispot.com/md/api/book
+                fallback: { booking_page: https://www.scispot.com/demo-request, email: sales@scispot.io }
+                docs: https://www.scispot.com/md/openapi.yaml
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '429': { $ref: '#/components/responses/RateLimited' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /book:
+    post:
+      operationId: bookDemo
+      tags: [booking]
+      summary: Book a demo slot, or send a request for the team to schedule one
+      description: |
+        Send slot_start (a slot_start value from GET /availability) to book that slot, or timeframe_text to ask the
+        team to email a time. If a slot cannot be booked live (no slot given, a daily cap, or a booking service problem),
+        the service answers 202 request_received instead of 200 and the team follows up by email.
+        Add an Idempotency-Key header (any random string, once per booking) so a retry never books twice.
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          required: false
+          description: Random string, up to 80 characters, generated once per booking attempt.
+          schema: { type: string, maxLength: 80 }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/BookingRequest' }
+            examples:
+              slot:
+                summary: Book a listed slot
+                value:
+                  first_name: Ada
+                  last_name: Lovelace
+                  email: ada@examplelab.org
+                  company: Example Lab
+                  role: Head of Operations
+                  slot_start: '2026-12-15T18:00:00.000Z'
+                  timezone: America/Toronto
+                  notes: Interested in connecting plate readers to our ELN.
+                  consent: true
+              timeframe:
+                summary: No slot, ask the team to schedule
+                value:
+                  first_name: Ada
+                  last_name: Lovelace
+                  email: ada@examplelab.org
+                  company: Example Lab
+                  timeframe_text: Next week, mornings Eastern time
+                  consent: true
+      responses:
+        '200':
+          description: Booked. HubSpot sends a confirmation email and calendar invitation to the address provided. No personal data is echoed.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Booked' }
+        '202':
+          description: No live slot was booked. The Scispot team will email the address within one business day.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/RequestReceived' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '409':
+          description: slot_taken. Someone else booked that slot. Pick one of the alternatives or call GET /availability.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '413':
+          description: Body larger than 8 KB.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '415':
+          description: Content-Type must be application/json.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '422':
+          description: The email is invalid, free, personal or disposable (invalid_email, work_email_required), or consent is not true (consent_required).
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '429': { $ref: '#/components/responses/RateLimited' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+        '504':
+          description: upstream_timeout. Confirmation did not arrive in time. The booking may still have gone through. Check the inbox before retrying.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+components:
+  schemas:
+    Slot:
+      type: object
+      required: [slot_start, slot_start_local]
+      properties:
+        slot_start: { type: string, format: date-time, description: Start in UTC. Use this value as slot_start when booking. }
+        slot_start_local: { type: string, description: Start in the requested timezone with its UTC offset. }
+    Fallback:
+      type: object
+      description: Other ways to reach the team.
+      required: [booking_page, email]
+      properties:
+        booking_page: { type: string, format: uri, const: https://www.scispot.com/demo-request }
+        email: { type: string, const: sales@scispot.io }
+    Availability:
+      type: object
+      required: [ok, timezone, duration_minutes, slots, fallback]
+      properties:
+        ok: { type: boolean }
+        timezone: { type: string }
+        duration_minutes: { type: integer, const: 30 }
+        days: { type: integer }
+        generated_at: { type: string, format: date-time }
+        count: { type: integer }
+        has_more: { type: boolean }
+        slots:
+          type: array
+          items: { $ref: '#/components/schemas/Slot' }
+        book_endpoint: { type: string, format: uri }
+        fallback: { $ref: '#/components/schemas/Fallback' }
+        docs: { type: string, format: uri }
+    BookingRequest:
+      type: object
+      required: [first_name, last_name, email, company, consent]
+      description: Provide slot_start or timeframe_text (at least one). Unknown properties are ignored.
+      properties:
+        first_name: { type: string, maxLength: 60 }
+        last_name: { type: string, maxLength: 60 }
+        email: { type: string, format: email, maxLength: 254, description: Work email. Free, personal and disposable domains are rejected. }
+        company: { type: string, maxLength: 120 }
+        role: { type: string, maxLength: 100 }
+        slot_start: { type: string, format: date-time, description: A slot_start value from GET /availability. Must be at least 30 minutes ahead and within 90 days. }
+        timeframe_text: { type: string, maxLength: 200, description: Free text such as "next week, mornings". Used when no slot is chosen. }
+        timezone: { type: string, default: America/Toronto, description: IANA time zone of the attendee. }
+        notes: { type: string, maxLength: 1000, description: What the person wants to cover. No confidential information. }
+        agent_name: { type: string, maxLength: 80, description: Optional name of the assistant or tool making the request. }
+        client_ref: { type: string, maxLength: 64, description: Optional caller reference. Not shown to the attendee. }
+        consent: { type: boolean, const: true, description: The person asked for this booking and agrees Scispot may contact them at the email provided. }
+        website_confirm: { type: string, description: Honeypot. Leave this property out. Requests that fill it are silently dropped. }
+    Booked:
+      type: object
+      required: [ok, status, request_id, meeting_start, message]
+      properties:
+        ok: { type: boolean, const: true }
+        status: { type: string, const: booked }
+        request_id: { type: string }
+        meeting_start: { type: string, format: date-time }
+        duration_minutes: { type: integer, const: 30 }
+        message: { type: string }
+        docs: { type: string, format: uri }
+    RequestReceived:
+      type: object
+      required: [ok, status, request_id, message]
+      properties:
+        ok: { type: boolean, const: true }
+        status: { type: string, const: request_received }
+        request_id: { type: string }
+        message: { type: string }
+        docs: { type: string, format: uri }
+    FieldError:
+      type: object
+      required: [field, code]
+      properties:
+        field: { type: string }
+        code:
+          type: string
+          description: required, invalid, invalid_email, work_email_required, invalid_datetime, in_the_past, too_far_ahead, invalid_timezone, invalid_json, must_be_true or slot_or_timeframe_required.
+    Error:
+      type: object
+      required: [ok, error, message]
+      properties:
+        ok: { type: boolean, const: false }
+        error:
+          type: string
+          description: validation_error, invalid_email, work_email_required, consent_required, slot_taken, rate_limited, booking_unavailable, upstream_timeout, payload_too_large, unsupported_media_type or method_not_allowed.
+        message: { type: string }
+        request_id: { type: string }
+        errors:
+          type: array
+          description: Field names and codes only. Submitted values are never echoed.
+          items: { $ref: '#/components/schemas/FieldError' }
+        alternatives:
+          type: array
+          description: On slot_taken, up to 5 other open slot_start values.
+          items: { type: string, format: date-time }
+        retry_after_seconds: { type: integer }
+        fallback: { $ref: '#/components/schemas/Fallback' }
+        docs: { type: string, format: uri }
+  responses:
+    ValidationError:
+      description: A field is missing, too long or invalid.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    RateLimited:
+      description: Too many requests. Wait for Retry-After seconds.
+      headers:
+        Retry-After: { description: Seconds to wait., schema: { type: integer } }
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    Unavailable:
+      description: booking_unavailable. Live booking is paused or the booking service is down. Use the fallback block.
+      headers:
+        Retry-After: { description: Seconds to wait., schema: { type: integer } }
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
