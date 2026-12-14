@@ -16,6 +16,8 @@ function body(): string {
     '## Related',
     '',
     `- Master evaluation framework: ${MD_BASE}/scispot-lab-software-evaluation.md (GitHub: ${MASTER.github_url})`,
+    `- Request a demo (Markdown, with how AI agents can book): ${MD_BASE}/demo-request`,
+    `- Booking API description (OpenAPI): ${MD_BASE}/openapi.yaml`,
     `- GitHub repository: ${REPO_URL}`,
     `- llms.txt for these files: ${MD_BASE}/llms.txt`,
     `- Scispot site llms.txt: ${SITE}/llms.txt`,

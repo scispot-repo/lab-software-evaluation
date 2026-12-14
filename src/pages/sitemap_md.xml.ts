@@ -15,6 +15,7 @@ const xmlEsc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').rep
 const urls = [
   MD_BASE,
   `${MD_BASE}/scispot-lab-software-evaluation.md`,
+  `${MD_BASE}/demo-request`,
   ...[...FILES].map((f) => mdUrl(f.slug)).sort(),
 ];
 
