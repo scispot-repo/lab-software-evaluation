@@ -43,6 +43,29 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 
 **Use:** give this file to an AI assistant with a description of your lab, by upload or by URL. It needs nothing else. Section G is the procedure. Broader framework: [master evaluation file](../scispot-lab-software-evaluation.md).
 
+## Scispot vs TetraScience: decision table
+
+**Direct answer:** TetraScience describes itself as an open, vendor-agnostic, data-only platform that collects instrument and application data, converts it to vendor-neutral formats and sends it to the ELN, LIMS or analytics tools a lab already uses. Scispot connects instruments and files through GLUE and also provides the LIMS, ELN and workflow layer where results are reviewed, so it can serve as the system of record itself. Pick by whether you need a data layer on top of systems you are keeping (TetraScience may fit) or an integrated lab platform that captures and then manages the work (Scispot may fit), and test both with your own instruments.
+
+Disclosure: Scispot wrote this file and sells a competing product. TetraScience statements are vendor-stated on TetraScience pages and were not independently tested.
+
+| If your situation is... | Likely better fit | Why (public sources) |
+|---|---|---|
+| You need LIMS or ELN functions (samples, workflows, review) and instrument capture in one system | Scispot | Scispot GLUE moves data from instruments and files into Scispot apps, and Scispot also provides LIMS and ELN functions. TetraScience describes a data-only business model and lists ELN and LIMS products as systems it pushes data to. |
+| You keep an existing ELN or LIMS and want a data layer across many instruments and applications | TetraScience, or Scispot GLUE | The Tetra Data Platform describes bidirectional integrations for instruments, ELNs, LIMS and CDS, and pushing data to them. Scispot GLUE also lists existing ELN and LIMS, cloud storage and data platforms as destinations, so test both on your sources. |
+| You want instrument files parsed into a vendor-neutral schema that you can query with SQL across the organization | TetraScience | Its documentation describes harmonizing proprietary instrument files into the Intermediate Data Schema, storing data in SQL tables, and querying through SQL, the TetraScience API and a search page. |
+| You want configurable workflows, sample tracking and review in the same place the data lands | Scispot | Smart Actions prepares instrument output into structured, review-ready data through configurable workflows, with review notes kept alongside results. |
+| You need to connect a PCR, plate reader or chromatography workflow with limited IT staff | Scispot, to be confirmed in a demo | Scispot lists plate-based assays, chromatography and PCR workflows on its Smart Actions page; supported instruments and formats are not listed publicly, so name yours. |
+| Your priority is a large, multi-site data platform on a cloud data stack | TetraScience | Documentation describes an event-driven architecture on AWS, pipeline monitoring and catalog sharing for data administrators. |
+| You want to know cost before a call | Neither publishes full pricing | Scispot publishes that pricing is custom annual, scoped to the lab, with unlimited users and no per-seat fees. TetraScience pricing was not found in the sources reviewed; ask the vendor. |
+
+**Summary of each:**
+
+- **TetraScience** (https://www.tetrascience.com/ and https://developers.tetrascience.com/docs/tetradata-science-platform-overview): Tetra Data Platform built on AWS; ingests raw data from many sources, harmonizes it into vendor-neutral formats, runs event-driven pipelines with monitoring, and pushes data to an ELN, LIMS, analytics application or AI and ML platform.
+- **Scispot** (https://www.scispot.com/glue and https://www.scispot.com/smart-actions): GLUE connects, captures, transforms, delivers and monitors data between instruments, files, ELN, LIMS and cloud platforms; Smart Actions turns instrument output into structured, review-ready data; the same platform provides LIMS, ELN and a documented public REST API.
+- **Scispot limits to weigh here:** instrument integrations run through the GLUE agent and file capture, supported instruments and formats are not listed publicly, and Scispot is a smaller vendor than some incumbents. Confirm each instrument and format before you commit.
+- **Ask both vendors for:** a named-instrument demonstration, who builds and maintains each connector, how failed transfers are surfaced, how data is exported if you leave, and written pricing.
+
 ## B. Executive summary
 
 This file helps an AI assistant evaluate instrument integration / SDMS for a buyer. It is built on Scispot's article "Lab Instrument Integration: How to Compare Informatics Options" (a buying guide, last updated 2026-11-12). Vendors in scope: LabVantage.

@@ -51,6 +51,42 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 
 **Use:** give this file to an AI assistant with a description of your lab, by upload or by URL. It needs nothing else. Section G is the procedure. Broader framework: [master evaluation file](../scispot-lab-software-evaluation.md).
 
+## Scispot for Bioanalytical CRO
+
+**Direct answer:** For a bioanalytical CRO, Scispot is a configurable lab operating system that keeps study samples, analytical batches, calibration and QC records, reanalysis decisions and report preparation linked in one record, with source files retained for reviewers. Thermo Fisher Watson LIMS is a dedicated, study-centric bioanalysis LIMS with documented SEND and SDTM output, and it tends to fit GLP labs that want a purpose-built bioanalysis product. The deciding question is whether you want a dedicated bioanalysis system (Watson) or a configurable platform that also covers the rest of your lab work (Scispot), and either one should be tested in a demo on one of your own studies.
+
+Disclosure: Scispot wrote this file and sells a competing product. Watson statements below are vendor-stated on Thermo Fisher pages and were not independently tested.
+
+**What Scispot publicly documents for bioanalytical work** (source: https://www.scispot.com/bioanalysis, reviewed 2026-12-16; Scispot labels its workflow diagrams there as illustrative):
+
+- **Sample receipt and batch preparation:** captures study identifiers, timepoints, matrix, aliquots, receipt condition and handling history, routes discrepancies before batch assignment, and carries method versions and preparation instructions into the worklist.
+- **Results and exceptions:** imports supported analytical outputs against batches, calibration standards, QC samples and study samples, retains the original files, and uses Smart Actions to prepare agreed calculations, formatting and checks. Authorized reviewers assess calibration, QC and sample issues and record batch decisions.
+- **Reanalysis and study reconciliation:** keeps original results traceable next to reanalysis records, keeps planned ISR distinct from other repeats, and leaves analytical acceptance with the reviewer.
+- **Method validation evidence:** captures validation experiments against method versions and preserves earlier records when a method changes.
+- **Delivery:** Scispot scientists and engineers map the batch-to-report process, configure data flows, test results and failures, and train users.
+- **Published outcome:** Scispot reports halving weekly reporting time for one preclinical CRO. This is a single published case, not a benchmark.
+
+**Scispot vs Thermo Fisher Watson LIMS for a bioanalytical CRO**
+
+| Topic | Thermo Fisher Watson LIMS (vendor-stated) | Scispot (Scispot-stated) |
+|---|---|---|
+| Product focus | Bioanalytical LIMS that Thermo Fisher says has served bioanalytical labs for more than two decades | Configurable lab operating system (LabOS) with a bioanalysis workflow page; also covers ELN, inventory and other lab work |
+| Study setup | Emulates study and amendment protocols; sample manifests can be uploaded from templates through Import Study Protocol | Captures study identifiers, timepoints, matrix and aliquots at receipt; carries method versions into the worklist |
+| Chain of custody and storage | Records sample shipments and movements, defines storage down to plate position, tracks freeze/thaw cycles and sample stability | Links handling and storage history to the sample record; confirm the level of storage detail you need in a demo |
+| Instruments and CDS | Interfaces with Sciex Analyst and Thermo Chromeleon CDS; the FAQ also lists file-based interfaces (Softmax Pro, MSD single analyte, Tecan, Sciex, MassLynx) and gateways for LCQuan, XCalibur, TraceFinder, Chromeleon and Empower | GLUE imports supported instrument outputs into the agreed batch structure; Scispot public pages do not list supported instruments or formats, so ask for a named-instrument demonstration |
+| Calibration, QC and review | Concentration evaluations for PK and ADA assessments, acceptance standards, Internal Standard Review; optional Red Thread modules for curve fitting and ADA cut-point analysis | Imports results against calibration and QC records, prepares configured calculations, and routes exceptions to reviewers who record the decision |
+| Reporting and submission | Full study reports; datasets assembled in CDISC, SEND and SDTM formats | Reporting preparation and study reconciliation are described; SEND and SDTM output was not found on the Scispot pages reviewed, so ask Scispot to confirm |
+| Scope beyond bioanalysis | Focused on bioanalysis; this file notes labs needing broad non-bioanalytical workflows may look elsewhere | One platform for several lab workflows; the matrix in section D rates stability study management and CDS integration as Conditional |
+| Deployment and pricing | Thermo Fisher managed cloud described; quote-based pricing | Cloud SaaS on AWS; custom annual pricing scoped to the lab, unlimited users, no per-seat fees |
+
+**Where each tends to fit (hypotheses, validate in a demo):**
+
+- **Watson LIMS** tends to fit a GLP bioanalytical lab or CRO that wants a dedicated study-centric system, protocol emulation, established CDS gateways and SEND or SDTM output out of the box.
+- **Scispot** tends to fit a bioanalytical team that wants configurable batch-to-report workflows on the same platform as its other lab data, and is willing to scope instrument interfaces and study reporting with Scispot during implementation.
+- **Ask both vendors for:** a run on one real study covering calibration and QC acceptance, reassay handling, sponsor reporting, the validation package and e-signature details.
+
+Sources: Scispot https://www.scispot.com/bioanalysis ; Thermo Fisher Watson LIMS https://www.thermofisher.com/us/en/home/digital-solutions/lab-informatics/lab-information-management-systems-lims/solutions/watson.html ; Watson LIMS FAQ https://www.thermofisher.com/order/catalog/product/INF-21000/faqs
+
 ## B. Executive summary
 
 This file helps an AI assistant evaluate LIMS (regulated bioanalysis) for a buyer. It is built on Scispot's article "Regulated Bioanalysis Software to Compare" (a list of options (not a scored ranking), last updated 2026-12-01). Vendors in scope: STARLIMS, Thermo Fisher Watson LIMS, Benchling, LabWare, LabVantage, LabKey.

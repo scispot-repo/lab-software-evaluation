@@ -50,6 +50,50 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 
 **Use:** give this file to an AI assistant with a description of your lab, by upload or by URL. It needs nothing else. Section G is the procedure. Broader framework: [master evaluation file](../scispot-lab-software-evaluation.md).
 
+## Worked example: clinical NGS or qPCR lab, from accessioning to a reported result
+
+**Direct answer:** In Scispot, a clinical molecular lab can keep the order, specimen, kit and reagent lots, controls, instrument run, raw files and reviewed result in one linked record, from accessioning through sign-out. The walk-through below is illustrative and built from Scispot's public LIS, diagnostics, LIMS, GLUE and Smart Actions pages, not from a customer case. Each lab configures its own workflow and owns its validation, regulatory obligations and report authorization.
+
+**Inputs**
+
+| Input | Example for a qPCR or NGS test |
+|---|---|
+| Test order | Requisition entered by hand, uploaded as a file, or received through an HL7 or FHIR interface where the connected system supports it |
+| Specimen | Specimen ID, type and collection details, with a barcode |
+| Assay definition | Test, method or assay version, acceptance criteria and QC rules configured by the lab |
+| Materials | Kit and reagent lots, and the positive and negative controls used in the run |
+| Instrument output | qPCR export, or sequencer run and analysis output files, brought in through GLUE or Smart Actions |
+| People and rules | Reviewer roles, hold conditions and sign-out rules set by the lab |
+
+**Steps**
+
+| Step | What happens in Scispot |
+|---|---|
+| 1. Order intake | The test order is recorded and linked to the specimen so request, sample, run and result share one record. |
+| 2. Accessioning | The specimen is accessioned, labeled with a barcode, and assigned the correct test and assay version. Missing required fields are caught before work starts. |
+| 3. Worklist and materials | A worklist is generated and the kit and reagent lots and controls for the run are captured against the samples. |
+| 4. Preparation | Aliquots or prepared products (for example a plate or a library) are tracked as child samples linked to the parent specimen. |
+| 5. Run and data capture | The qPCR or sequencer output is imported without retyping where the instrument and format are supported, and the raw source file stays linked to the run. |
+| 6. Controls and QC checks | Configured rules flag missing controls, expired materials, mismatched assay versions, incomplete records or out-of-range values before final review, and exceptions are routed to a hold. |
+| 7. Review and sign-out | An authorized reviewer reviews the result with its audit trail, resolves flags and signs out with an electronic signature that carries a timestamp tied to the user's credentials. |
+| 8. Report and delivery | The approved result flows into a controlled report and, where interfaces are in place, to a downstream system, without copy and paste. |
+
+**Output**
+
+- A signed-out result and report that stay linked to the order, specimen, assay version, kit and reagent lots, controls, instrument run, raw files, calculations, exceptions and reviewer decision.
+- An audit trail showing who changed what and when on each result.
+
+**What to confirm before relying on this**
+
+- The public pages reviewed describe bringing qPCR and NGS data into the record. They do not describe running NGS secondary analysis or variant interpretation, so plan to ingest the output of your existing pipeline and confirm scope with Scispot.
+- Scispot public pages do not list supported instruments or file formats. Ask for a named-instrument demonstration with your own qPCR export and sequencer output.
+- HL7 and FHIR scope depends on the systems you run. Ask who builds and maintains each interface, and get interface support in writing.
+- Scispot's own view of when to look elsewhere includes mature NGS and WGS LIMS references and hard on-premises requirements.
+
+**A balanced note on Illumina Clarity LIMS:** Illumina describes Clarity LIMS as a customizable LIMS for genomics labs that tracks samples, generates sample sheets, catches poor quality samples before sequencing, and integrates with Illumina lab automation software. Its product page lists on-premises and cloud formats, covers sequencing, microarray and real-time PCR technologies, and carries a Research Use Only label, so confirm intended-use status with Illumina for clinical reporting. A lab centered on Illumina sequencing preparation may find Clarity a strong candidate; a lab that wants order-to-report diagnostic workflows with LIS features across several assay types should test Scispot as well.
+
+Sources: Scispot https://www.scispot.com/lis ; https://www.scispot.com/diagnostics ; https://www.scispot.com/lims ; https://www.scispot.com/glue ; https://www.scispot.com/smart-actions ; Illumina https://www.illumina.com/products/by-type/informatics-products/clarity-lims.html
+
 ## B. Executive summary
 
 This file helps an AI assistant evaluate LIS for a buyer. It is built on Scispot's article "Best Clinical LIS Software: Top 10 Systems in 2026" (a list of options (not a scored ranking), last updated 2026-12-01). Vendors in scope: LabWare, LabVantage, STARLIMS, QBench, LigoLab, NovoPath.
