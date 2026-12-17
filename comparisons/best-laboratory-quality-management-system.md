@@ -43,6 +43,49 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 
 **Use:** give this file to an AI assistant with a description of your lab, by upload or by URL. It needs nothing else. Section G is the procedure. Broader framework: [master evaluation file](../scispot-lab-software-evaluation.md).
 
+## Worked example: IVD or multiplex assay kit manufacturer, from reagent receipt to kit lot release
+
+**Direct answer:** In Scispot, a diagnostic or multiplex assay kit manufacturer can keep supplier lots, component and reagent lots, controls, instrument runs, QC results, the release decision and the quality records around them linked in one evidence chain, from incoming material to a released kit lot and certificate. The walk-through below is illustrative and built from Scispot's public diagnostics, QMS and Smart Actions pages, not from a customer case. Each manufacturer defines its own procedures and owns its quality system, validation scope and regulatory obligations.
+
+**Inputs**
+
+| Input | Example for a multiplex assay kit |
+|---|---|
+| Product definition | Assay or kit version, requirements, protocols and acceptance criteria as configured by the manufacturer |
+| Incoming materials | Supplier lots for antibodies, beads, buffers and other components, with receipt, storage and expiry details |
+| Controlled documents | SOPs and protocols with version control and approval workflows |
+| Lot manufacturing and QC data | Reagent and kit lot records, plate or run records, instrument output files and control results |
+| Rules and roles | QC gates, required fields, exception paths, reviewer and approver roles set by the manufacturer |
+
+**Steps**
+
+| Step | What happens in Scispot |
+|---|---|
+| 1. Document control | The SOPs and protocols for receiving, building and testing the kit are held with version control and an approval workflow, and staff training can be linked to the documents they must follow. |
+| 2. Incoming materials | Supplier lots are received and recorded with storage and expiry, and are linked to the kit and reagent lots made from them. |
+| 3. Kit lot build | The kit lot is recorded against its product version, with the component and reagent lots used, so supplier lot to kit lot traceability sits in one record. |
+| 4. Lot testing | Plate or run data from the lot QC tests is brought in from instruments or files without retyping where the instrument and format are supported, with the raw source file kept linked to the run. |
+| 5. QC gates | Configured rules flag missing controls, expired materials, mismatched assay versions, incomplete records or out-of-range values before the result reaches final review, and exceptions are routed to a hold. |
+| 6. Review and release | An authorized reviewer resolves flags and approves or rejects the lot with an electronic signature, and the audit trail records each action with a timestamp. |
+| 7. Certificate and output | The approved lot data flows into a controlled output such as a Certificate of Analysis, without copy and paste, and stays linked to the lot, product version, method, instrument data, calculations, exceptions and reviewer decision. |
+| 8. Failed control or complaint | If a control fails or an unexpected result appears, the supplier lot, kit and reagent lots, product version, method, instrument and prior evidence are searched together to see what is affected, and the investigation is routed into the manufacturer's QMS with its scientific and operating context. |
+| 9. Change control | If a procedure, material or method has to change, a configurable change control workflow tracks the change, reminders and reporting, and the revised document goes through approval and acknowledgment. |
+
+**Output**
+
+- A released or rejected kit lot, with a certificate or report, that stays linked to its supplier lots, reagent and kit lots, product version, controls, instrument runs, raw files, exceptions and reviewer decision.
+- An audit trail showing who changed what and when.
+- A searchable record of the affected lots and runs when an investigation or change is opened.
+
+**What to confirm before relying on this**
+
+- Scispot's diagnostics page says a diagnostic product manufacturer and a clinical testing laboratory have different obligations and that intended use, system boundaries and validation need to be defined for each customer. Ask Scispot what its validation support covers for a manufacturer, and what you must document yourself.
+- The public pages reviewed describe change control and routing an investigation into a QMS. They do not describe deviation, nonconformance or CAPA records as a named Scispot module, so confirm whether those records live in Scispot QMS ++ or in the quality system you already use.
+- Scispot public pages do not list supported instruments or file formats. Ask for a named-instrument demonstration with your own plate reader or multiplex analyzer output.
+- Ask which regulatory frameworks your product needs to meet and how each requirement would be configured and evidenced, rather than relying on a general statement.
+
+Sources: Scispot https://www.scispot.com/diagnostics ; https://www.scispot.com/qms ; https://www.scispot.com/smart-actions ; https://www.scispot.com/glue . Reviewed 2026-12-17.
+
 ## B. Executive summary
 
 This file helps an AI assistant evaluate QMS for a buyer. It is built on Scispot's article "Laboratory QMS Software: How to Choose the Best System 2027" (a buying guide, last updated 2026-12-03). Vendors in scope: the software category in general.

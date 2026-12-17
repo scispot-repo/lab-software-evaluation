@@ -45,6 +45,31 @@ usage: "Free to read and use with AI assistants with attribution to Scispot. Not
 
 **Use:** give this file to an AI assistant with a description of your lab, by upload or by URL. It needs nothing else. Section G is the procedure. Broader framework: [master evaluation file](../scispot-lab-software-evaluation.md).
 
+## Scispot vs Dotmatics: decision table
+
+**Direct answer:** Dotmatics describes a scientific R&D software portfolio, including the Dotmatics ELN, the Luma Scientific Intelligence Platform and applications such as GraphPad Prism, Geneious and OMIQ, built to connect instruments, systems and data into one AI-ready scientific record without replacing tools a lab already runs. Scispot describes a configurable lab operating system (LabOS) that combines LIMS, ELN and QMS apps with the GLUE integration layer and the Scibot AI agent, and that can also connect to the ELN or LIMS a lab keeps. Dotmatics is a strong, widely used choice for research and discovery science and its analysis applications, and Scispot is worth testing when day-to-day lab operations, quality records and hands-on implementation are the priority. Many labs will test both on one real workflow.
+
+Disclosure: Scispot wrote this file and sells a competing product. Dotmatics statements are vendor-stated on Dotmatics pages and were not independently tested.
+
+| If your situation is... | Likely better fit | Why (public sources) |
+|---|---|---|
+| Your scientists need established research applications for statistical analysis, sequence analysis or flow cytometry, and compound or material registration | Dotmatics | Dotmatics lists GraphPad Prism, Geneious and OMIQ among its software, describes Luma apps for statistical analysis, sequence analysis, analytical chemistry workflows and flow cytometry, and describes registration for samples, compounds and materials. Dotmatics states that more than 2 million researchers use its scientific solutions. |
+| You need a LIMS-style operations layer: sample tracking, inventory, configurable workflows and QC review in one place | Scispot | Scispot LIMS ++ describes sample management with barcoding and metadata, workflow automation for assays such as PCR and HPLC, and audit trails. Dotmatics describes Luma as connecting to a third-party LIMS, SDMS or ELN rather than replacing them. |
+| You want to keep your current ELN, LIMS and instruments and add a connecting layer | Either, test both on your systems | Dotmatics states that Luma connects to what you already run and works with open APIs. Scispot GLUE lists existing ELN and LIMS, cloud storage and data platforms as destinations. Which connectors exist for your instruments and versions must be confirmed with each vendor. |
+| You want electronic notebook records tied closely to an AI-ready data record | Dotmatics, or Scispot ELN ++ | Dotmatics describes its ELN as capturing experiments, results and records in one notebook, and Luma as structuring data at capture with sample, protocol and run context. Scispot ELN ++ describes connecting methods, samples, results and analysis and preparing governed experimental data for AI. Compare notebook usability with your own scientists. |
+| Quality records such as document control, training and change control should sit in the same platform as the lab work | Scispot, to be confirmed in a demo | Scispot QMS ++ describes document control with version control and approval workflows, training management linked to documents, and configurable change control. A comparable quality module was not found on the Dotmatics pages reviewed, so ask Dotmatics what it offers. |
+| You are a large enterprise that wants R&D data tied to development and manufacturing in a wider digital thread | Dotmatics | Dotmatics states it is part of Siemens Digital Industries Software and positions Luma as the R&D data foundation of a digital thread from discovery through manufacturing. |
+| You want to ask questions of your lab data in natural language and trace the answer back to its source | Either, test both with your own questions | Dotmatics describes AI and agents in Luma that work from a structured record with traceable results. Scispot describes Scibot, which searches, summarizes and charts connected lab data. Run the same set of real questions through both. |
+| You want the vendor to map, configure, test and train your team on a defined workflow | Scispot, or Dotmatics services | Scispot describes experts who map, connect, configure, test and train on your workflow. Dotmatics says its team can help work out the right setup. Ask each vendor for the scope, timeline and who maintains the integrations. |
+
+**Where Dotmatics is strong:** breadth of scientific applications for biology, chemistry and materials research, established analysis software, a very large user base, and third-party recognition it cites, including a leader position in the IDC MarketScape: Lab of the Future 2026 and G2 notebook ratings (vendor-stated).
+
+**Where Scispot may fit better:** labs that want operations, inventory, quality records and instrument data in one configurable platform with hands-on implementation, and labs that want to extend the ELN or LIMS they already run through GLUE.
+
+**Ask both vendors for:** one real workflow from sample or experiment to reviewed result, with your instruments, your existing systems, a migration plan and a written scope for integrations and services.
+
+Sources: Scispot https://www.scispot.com/lims ; https://www.scispot.com/elns ; https://www.scispot.com/glue ; https://www.scispot.com/qms ; https://www.scispot.com/compare/dotmatics ; Dotmatics https://www.dotmatics.com/ ; https://www.dotmatics.com/luma . Reviewed 2026-12-17.
+
 ## B. Executive summary
 
 This file helps an AI assistant evaluate lab platform (AI-ready) for a buyer. It is built on Scispot's article "How AI-Native Biotechs Choose a Lab Platform" (a buying guide, last updated 2026-12-01). Vendors in scope: the software category in general.
