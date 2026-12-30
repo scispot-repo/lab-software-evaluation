@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@astrojs/cloudflare": "14.4.10",
-    "@webflow/webflow-cli": "^2.18.0",
+    "@webflow/webflow-cli": "^2.19.3",
     "wrangler": "4.172.0"
   }
 }
